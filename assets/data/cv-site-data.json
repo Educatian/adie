@@ -39,7 +39,7 @@
   },
   "stats": [
     {
-      "value": "63",
+      "value": "64",
       "label": "Journal articles"
     },
     {
@@ -51,7 +51,7 @@
       "label": "Book chapters"
     },
     {
-      "value": "42",
+      "value": "41",
       "label": "Working papers"
     },
     {
@@ -158,6 +158,11 @@
     "Finalist, Instructional Systems and Learning Technologies Program Award (2016–2021), Florida State University"
   ],
   "news": [
+    {
+      "date": "2026-12-23",
+      "type": "Accepted",
+      "text": "A systematic review of learning analytics for feedback support in K–12 settings, with Jieun Lim and Chaeyeon Kim, accepted by Educational Research Review; now in production."
+    },
     {
       "date": "2026-11-02",
       "type": "Submission",
@@ -277,6 +282,20 @@
     }
   ],
   "publications": [
+    {
+      "year": "2026",
+      "title": "A systematic review of learning analytics for feedback support in K–12 settings",
+      "authors": "Lim, J., Kim, C., & Moon, J.",
+      "venue": "Educational Research Review",
+      "link": "",
+      "tags": [
+        "Analytics",
+        "STEM",
+        "Review"
+      ],
+      "note": "",
+      "status": "In press"
+    },
     {
       "year": "",
       "title": "GAIDE: A guiding framework for K-12 teachers in creating AI-powered learning technologies through vibe coding",
@@ -1104,6 +1123,12 @@
     }
   ],
   "completeJournalArticles": [
+    {
+      "year": "2026",
+      "category": "International",
+      "citation": "Lim, J., Kim, C., & Moon, J. (In press, 2026). A systematic review of learning analytics for feedback support in K–12 settings. Educational Research Review. [SSCI-indexed, IF = 10.3, IF5 = 16.7]",
+      "link": ""
+    },
     {
       "year": "",
       "category": "International",
@@ -1951,18 +1976,6 @@
     {
       "bucket": "Submitted or Under Review",
       "type": "Journal Manuscript",
-      "status": "Under review",
-      "year": "Pipeline",
-      "title": "A systematic review of learning analytics for feedback support in K–12 settings",
-      "authors": "Lim, J., Kim, C., & Moon, J.",
-      "note": "",
-      "venue": "Educational Research Review",
-      "citation": "Lim, J., Kim, C., & Moon, J. (under review). A systematic review of learning analytics for feedback support in K–12 settings. Educational Research Review. (SSCI-indexed journal).",
-      "link": ""
-    },
-    {
-      "bucket": "Submitted or Under Review",
-      "type": "Journal Manuscript",
       "status": "Submitted",
       "year": "Pipeline",
       "title": "Overcoming pre-service teachers’ AI anxiety through collaborative online discussions on generative AI: Linguistic insights in cognitive and emotional trajectories",
@@ -2178,10 +2191,10 @@
     }
   ],
   "workingPaperSummary": {
-    "total": 42,
-    "submittedOrUnderReview": 37,
+    "total": 41,
+    "submittedOrUnderReview": 36,
     "inPreparation": 5,
-    "journalManuscripts": 33,
+    "journalManuscripts": 32,
     "bookChapters": 5,
     "conferenceProposals": 4
   },
