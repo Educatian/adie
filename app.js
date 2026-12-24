@@ -351,23 +351,7 @@
     return journalCoverProfiles.find((profile) => profile.terms.some((term) => venue.includes(term))) || null;
   }
 
-  // Paper-specific thumbnails, used instead of the journal cover. Keyed by exact title.
-  const publicationThumbProfiles = {
-    "A systematic review of learning analytics for feedback support in K–12 settings": {
-      image: "assets/img/publication-thumbs/la-feedback-k12-review.png",
-      alt: "Graphic for this paper: a bar chart beside lines of text inside a speech bubble"
-    }
-  };
-
   function journalThumbnail(pub, size = "card") {
-    const paperThumb = publicationThumbProfiles[pub.title];
-    if (paperThumb) {
-      return `
-        <div class="publication-thumbnail publication-thumbnail-${size}">
-          <img src="${escapeHtml(paperThumb.image)}" alt="${escapeHtml(paperThumb.alt)}" loading="lazy" decoding="async">
-        </div>
-      `;
-    }
     const profile = journalCoverProfile(pub);
     const isBookChapter = pub.type === "Book Chapter";
     const venue = String(pub.bookTitle || pub.venue || (isBookChapter ? "Scholarly Book" : "Scholarly Journal")).replace(/,\s*\d.*$/, "").trim();
