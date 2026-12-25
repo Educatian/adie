@@ -97,7 +97,7 @@
     if (!Number.isNaN(when.getTime())) $("[data-sync]").textContent = `${live ? "Read live from the CV record" : "Record"} of ${when.toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}.`;
   }
 
-  /* Projects. The four games are not released and Cobot Lab has its own entry, so this list leaves them out. */
+  /* Projects. Learning games and Cobot Lab have their own entries, so this list leaves them out. */
   const elsewhere = new Set(["ethobot-vr", "reboot-seoul-2050", "cobot-lab"]);
   const privateRepos = new Set(["TeachPlay"]);
   const offline = new Set(["https://thecrimsonthread.vercel.app"]); // TODO: returned 404 on 2026-12-25, add the new address when there is one
