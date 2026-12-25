@@ -4,26 +4,25 @@ Static research-group website for the Adaptive Design of Immersive E-Learning La
 
 ## Site Sections
 
-- Hero with a live Cobot Lab gameplay capture as background (`assets/img/hero/cobotlab-hero.gif`, swapped in after load by `assets/js/hero-reel.js`; poster WebP for reduced motion / Save-Data), scanline overlay, theme toggle, and above-the-fold lab title.
-- Mission and director profile.
-- Research directions, research constellation, people, Advising Impact, publications, projects and collaborations, funding portfolio, and join/contact sections.
-- Publications include a featured lab-collaboration grid and a capped full-record list with tag filters, show-all toggle, and a link to Dr. Moon's CV.
+- Opening: the lab mark built in 3D on open water, with the lab name, affiliation and director.
+- Mission, research directions (one arch with a 3D emblem each), partners (globe), research programs, people, publications, projects (including the learning games), courses, funding, news and honors, join and contact.
 
 ## Structure
 
-- `index.html` contains the semantic page shell, SEO metadata, Open Graph/Twitter cards, favicon, and JSON-LD.
-- `styles.css` defines the light/dark design system, responsive layout, motion rules, hero contrast scrim, and CSS-only initials fallback for people without photos.
-- `app.js` renders people, research areas, Advising Impact, publications, projects, grants, counters, filters, theme state, contact mailto handling, the animated hero canvas, and the D3 constellation.
-- `assets/data/cv-site-data.json` is the bundled CV-derived snapshot.
-- `assets/data/cv-site-data.js` wraps the snapshot for direct `file://` viewing and offline fallback.
-- `assets/data/cv-projects-data.js` provides project/prototype data.
-- `assets/img/people/` contains real student photo avatars; `assets/img/moon-headshot.jpg` is the director photo.
-- `assets/img/addie-symbol.svg` and the matching lockups are the Figma-exported Immersive Frame identity assets; `assets/img/og-image-immersive-frame.png` is the 1200×630 social preview.
-- `assets/img/journal-covers/` supplies lazy-loaded journal thumbnails for featured and full publication cards, with an on-brand text fallback when a cover is unavailable.
+- `index.html` holds the page text, including mission, research directions, people and game descriptions, so it is readable without JavaScript.
+- `site.css` holds the layout, type and the light and dark themes.
+- `app.js` renders the CV-based lists (publications, funding, talks, news, honors), the project list, search, the stills viewer, theme, navigation and the contact draft. The `LAB` table near the top lists member names as they appear in author lists. Update it when members change.
+- `assets/js/courses.js` renders the courses and keeps them in step with the CV site.
+- `assets/scene/` holds the 3D scene behind the page (`lab.js`), its runtime (`stage.js`), the section and card movement (`depth.js`) and the still images used when 3D is off. Each section marked `data-view` in `index.html` names a state of the scene. The scene loads after the page. It is skipped for reduced motion, data saver or missing WebGL2, and visitors can turn it off. Add `?tier=low` or `?tier=high` to the address to test a quality level.
+- `assets/vendor/three/` is three.js r180 (MIT). `assets/fonts/` is Archivo (SIL Open Font License 1.1).
+- `assets/data/cv-site-data.{json,js}` is the bundled CV snapshot, `cv-projects-data.js` the project list, `journal-covers.js` the cover lookup. `featured-projects.js` is kept as a record and is not loaded.
+- `assets/data/partners.js` holds the partner positions for the globe, in the order of the list in `index.html`. The land outline comes from Natural Earth (public domain).
+- `assets/games/` holds stills of the learning games. Reboot Seoul 2050 and Ethobot VR link to their public builds. MECHA LAB and Trace to Tide are not released, so do not link to their builds or to private repositories.
+- `assets/img/og-water.jpg` is the 1200×630 social preview.
 
 ## CV Auto-Sync
 
-On normal hosted page loads, `syncPaperRecords()` fetches `https://educatian.github.io/cv/assets/site-data.generated.json` with `cache: "no-cache"` and refreshes publications, working papers, grants, stats, and related record-driven sections. If the fetch is unavailable, blocked, or the site is opened from `file://`, the bundled `assets/data/cv-site-data.js` snapshot remains in use.
+On normal hosted page loads, `sync()` in `app.js` fetches `https://educatian.github.io/cv/assets/site-data.generated.json` with `cache: "no-cache"` and refreshes publications, working papers, grants, stats, and related record-driven sections. If the fetch is unavailable, blocked, or the site is opened from `file://`, the bundled `assets/data/cv-site-data.js` snapshot remains in use.
 
 ## Local Viewing
 
