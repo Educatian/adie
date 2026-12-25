@@ -11,10 +11,10 @@
 <meta property="og:title" content="AdDIE Lab | Adaptive Design of Immersive E-Learning">
 <meta property="og:description" content="A University of Alabama research group that designs and studies immersive, inclusive and analytics-rich learning environments.">
 <meta property="og:url" content="https://educatian.github.io/adie/">
-<meta property="og:image" content="https://educatian.github.io/adie/assets/img/og-frames.jpg">
+<meta property="og:image" content="https://educatian.github.io/adie/assets/img/og-water.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The AdDIE Lab mark as three large frames standing on water in front of a gold disc">
+<meta property="og:image:alt" content="The AdDIE Lab mark as three frames standing on water in front of a gold disc">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="assets/img/addie-symbol.svg">
 <link rel="apple-touch-icon" href="assets/img/addie-touch-icon.png">
@@ -24,14 +24,14 @@
   var root = document.documentElement, store = {};
   try { store = localStorage; } catch (e) {}
   root.dataset.theme = store["addie-theme"] || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
-  // 3D is used only when the visitor has not asked for less motion or less data, and the graphics chip supports WebGL2.
+  // 3D is used only when the visitor has not asked for less motion or less data, and WebGL2 works.
   var calm = matchMedia("(prefers-reduced-motion: reduce)").matches || (navigator.connection && navigator.connection.saveData);
   var want = store["addie-scene"] ? store["addie-scene"] === "on" : !calm, gl = false;
   if (want) try { gl = !!document.createElement("canvas").getContext("webgl2", { failIfMajorPerformanceCaveat: !store["addie-scene"] }); } catch (e) {}
   if (want && gl) root.className = "scene-on";
 })();
 </script>
-<link rel="stylesheet" href="site.css?v=20261225">
+<link rel="stylesheet" href="site.css?v=20261226">
 <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -80,20 +80,23 @@
       }
     </script>
 <script defer src="assets/data/cv-site-data.js?v=20261223-edurev-accepted"></script>
+<script defer src="assets/data/partners.js?v=20261226"></script>
 <script defer src="assets/data/cv-projects-data.js?v=20261225"></script>
 <script defer src="assets/data/journal-covers.js?v=20261225"></script>
 <script defer src="assets/data/teaching-design.js?v=31503a23c15c230368db"></script>
-<script defer src="app.js?v=20261225"></script>
-<script defer src="assets/js/courses.js?v=20261225"></script>
+<script defer src="app.js?v=20261226"></script>
+<script defer src="assets/js/courses.js?v=20261226"></script>
+<script defer src="assets/scene/depth.js?v=20261226"></script>
 </head>
 <body>
-<a class="skip" href="#mission">Skip to mission and research</a>
+<a class="skip" href="#mission">Skip to main content</a>
+<canvas id="scene" aria-hidden="true"></canvas>
+<div id="labels" aria-hidden="true"></div>
 <header class="head">
   <a class="brand" href="#top" aria-label="AdDIE Lab, top of page"><svg viewBox="36 36 184 184" width="38" height="38" aria-hidden="true"><path class="m1" d="M49.6 203.2V52.8H206.4V203.2" stroke-width="17.6"/><path class="m2" d="M78.4 188V81.6H177.6V188" stroke-width="14.4"/><path class="m3" d="M105.6 172.8V108.8H150.4V172.8" stroke-width="12.8"/><circle cx="128" cy="140.8" r="10.4"/></svg><span>AdDIE Lab</span></a>
   <nav id="nav" aria-label="Main">
     <ul>
-      <li><a href="#games">Games</a></li>
-      <li><a href="#mission">Mission</a></li>
+      <li><a href="#research">Research</a></li>
       <li><a href="#people">People</a></li>
       <li><a href="#publications">Publications</a></li>
       <li><a href="#projects">Projects</a></li>
@@ -102,110 +105,56 @@
       <li><a href="#join">Join</a></li>
     </ul>
   </nav>
+  <button class="tool" type="button" id="motion">3D off</button>
   <button class="tool" type="button" id="theme">Dark</button>
   <button class="tool menu" type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
 </header>
 <main id="top">
-  <section class="stage" id="stage" aria-label="Introduction and games">
-    <div class="view">
-      <div class="poster"></div>
-      <canvas aria-hidden="true"></canvas>
-      <button class="tool motion" type="button" id="motion">Turn off 3D</button>
-    </div>
-    <div class="stops">
-      <div class="stop" data-stop>
-        <div class="stop-in intro">
-          <h1>AdDIE Lab <span>Adaptive Design of Immersive E-Learning</span></h1>
-          <p class="sum">We design and study immersive, inclusive, analytics-rich learning environments that adapt to how learners engage, collaborate, and develop knowledge.</p>
-          <p class="acts"><a class="btn" href="#mission">Our research</a> <a class="btn quiet" href="#join">Join the lab</a></p>
-          <p class="where">The University of Alabama, College of Education</p>
-        </div>
-      </div>
-      <div class="works" id="games">
-        <article class="stop work" id="mecha" data-stop aria-labelledby="mecha-t">
-          <div class="stop-in"><div class="label">
-            <h2 id="mecha-t">MECHA // LAB: Night Shift</h2>
-            <p class="focus">Statics and machine design</p>
-            <p class="text">Players build a two-joint arm, draw its free-body diagram, calculate, and load-test the result. They also check what an in-game drafting assistant claims about the design and say where it is wrong. The physics is simplified for a game and has not yet been reviewed by a mechanical engineer.</p>
-            <p class="credit">Unity 6, Windows. In development.</p>
-            <div class="stills">
-              <button type="button" data-still="assets/games/mecha-1.webp"><img src="assets/games/mecha-1-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="A finished two-joint arm on the workbench at night"></button>
-              <button type="button" data-still="assets/games/mecha-2.webp"><img src="assets/games/mecha-2-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="The force diagram drawn over the arm, with the forces and moments panel"></button>
-              <button type="button" data-still="assets/games/mecha-3.webp"><img src="assets/games/mecha-3-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="A design that fails the load test and breaks at the shoulder"></button>
-              <button type="button" data-still="assets/games/mecha-4.webp"><img src="assets/games/mecha-4-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Lock Nine at dawn, with the gate raised"></button>
-            </div>
-          </div></div>
-        </article>
-        <article class="stop work right" id="tide" data-stop aria-labelledby="tide-t">
-          <div class="stop-in"><div class="label">
-            <h2 id="tide-t">Trace to Tide</h2>
-            <p class="focus">Place, history and nature</p>
-            <p class="text">A ten-stage bicycle ride from the Natchez Trace to the Gulf of Mexico, built at full scale from open map data. Twenty-five history boards tell what happened along the road, and the animals are those recorded there in October.</p>
-            <p class="credit">Unity 6, Windows. In development. Map data © OpenStreetMap contributors. Elevation: U.S. Geological Survey.</p>
-            <div class="stills">
-              <button type="button" data-still="assets/games/tide-1.webp"><img src="assets/games/tide-1-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Riding over the lake bridge at Gulf Shores towards a low sun"></button>
-              <button type="button" data-still="assets/games/tide-2.webp"><img src="assets/games/tide-2-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="White pelicans over the Tennessee River bridge"></button>
-              <button type="button" data-still="assets/games/tide-3.webp"><img src="assets/games/tide-3-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Open fields and October hills beside the Chief Ladiga Trail"></button>
-              <button type="button" data-still="assets/games/tide-4.webp"><img src="assets/games/tide-4-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Monarch butterflies in the dune grass at Gulf Shores"></button>
-            </div>
-          </div></div>
-        </article>
-        <article class="stop work" id="reboot" data-stop aria-labelledby="reboot-t">
-          <div class="stop-in"><div class="label">
-            <h2 id="reboot-t">Reboot Seoul 2050</h2>
-            <p class="focus">AI ethics and computational thinking</p>
-            <p class="text">Players program rescue routes, investigate evidence and compare who is helped or left waiting under different policies. An evidence-centered design framework links selected actions to research questions. The recorded actions are evidence for analysis, not a validated score.</p>
-            <p class="credit">Browser game, in development. The stills show the Korean edition.</p>
-            <div class="stills">
-              <button type="button" data-still="assets/games/reboot-1.webp"><img src="assets/games/reboot-1-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Lights return to a row of shops in the Suyu alley"></button>
-              <button type="button" data-still="assets/games/reboot-2.webp"><img src="assets/games/reboot-2-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="The rescue robot arrives in the dark Suyu alley"></button>
-              <button type="button" data-still="assets/games/reboot-3.webp"><img src="assets/games/reboot-3-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="A classroom in The Faceless School episode"></button>
-              <button type="button" data-still="assets/games/reboot-4.webp"><img src="assets/games/reboot-4-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Seoul in the early morning at the end of the campaign"></button>
-            </div>
-          </div></div>
-        </article>
-        <article class="stop work right" id="ethobot" data-stop aria-labelledby="ethobot-t">
-          <div class="stop-in"><div class="label">
-            <h2 id="ethobot-t">Ethobot VR</h2>
-            <p class="focus">Ethical reasoning in immersive environments</p>
-            <p class="text">Learners investigate dilemmas, hear different perspectives, inspect sources and revise a decision with evidence. Each episode leaves a record of the learner’s reasoning. Headset validation and empirical evaluation are the next steps.</p>
-            <p class="credit">Unity, in development.</p>
-            <div class="stills">
-              <button type="button" data-still="assets/games/ethobot-1.webp"><img src="assets/games/ethobot-1-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Meeting a harbor resident beside the waterfront in Harbor Echo"></button>
-              <button type="button" data-still="assets/games/ethobot-2.webp"><img src="assets/games/ethobot-2-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Inside Tide Cafe with residents of the town"></button>
-            </div>
-          </div></div>
-        </article>
-      </div>
+  <section class="hero" data-view="mark" aria-label="Introduction">
+    <div class="poster"></div>
+    <div class="intro">
+      <h1>AdDIE Lab <span>Adaptive Design of Immersive E-Learning</span></h1>
+      <p class="sum">We design and study immersive, inclusive, analytics-rich learning environments that adapt to how learners engage, collaborate, and develop knowledge.</p>
+      <p class="affil">Department of Educational Leadership, Policy, and Technology Studies<br>College of Education, The University of Alabama<br>Director: <a href="#people">Dr. Jewoong Moon</a>, Assistant Professor of Instructional Technology</p>
+      <p class="acts"><a class="btn" href="#research">Research</a> <a class="btn quiet" href="#publications">Publications</a> <a class="btn quiet" href="#join">Join the lab</a></p>
     </div>
   </section>
 
-  <section class="band mission" id="mission" aria-labelledby="mission-h">
+  <section class="sheet" id="mission" aria-labelledby="mission-h"><div class="in">
     <h2 id="mission-h">Mission</h2>
     <p class="lead">AdDIE Lab conducts immersive learning research and development examining how to promote students' learning engagement and knowledge development in digital learning environments.</p>
     <p class="prose">The work sits at the intersection of inclusive learning, immersive environments, and learning analytics, with a commitment to personalizing these environments for underrepresented learners, including learners with disabilities.</p>
+  </div></section>
+
+  <section class="research" id="research" aria-labelledby="research-h">
+    <ol class="areas">
+      <li data-view="area"><h2 id="research-h">Research directions</h2><h3>Immersive learning environments</h3><p>Digital games, VR, AR, and mixed reality environments for authentic learning and assessment.</p></li>
+      <li data-view="area"><h3>Learning analytics &amp; educational data mining</h3><p>Behavioral traces, multimodal data, and interpretable models of how learners act and adapt.</p></li>
+      <li data-view="area"><h3>Inclusive &amp; adaptive learning design</h3><p>Personalized learning environments for underrepresented learners, including learners with disabilities.</p></li>
+      <li data-view="area"><h3>Generative-AI-empowered learning &amp; agents</h3><p>Generative agents, teacher simulations, AI literacy, and evidence-based governance for AI in learning.</p></li>
+      <li data-view="area"><h3>Engineering / STEM education</h3><p>XR simulation, STEM problem solving, engineering education, and computational design research.</p></li>
+    </ol>
   </section>
 
-  <section class="band" id="research" aria-labelledby="research-h">
-    <h2 id="research-h">Research directions</h2>
-    <ul class="areas">
-      <li><h3>Immersive learning environments</h3><p>Digital games, VR, AR, and mixed reality environments for authentic learning and assessment.</p></li>
-      <li><h3>Learning analytics &amp; educational data mining</h3><p>Behavioral traces, multimodal data, and interpretable models of how learners act and adapt.</p></li>
-      <li><h3>Inclusive &amp; adaptive learning design</h3><p>Personalized learning environments for underrepresented learners, including learners with disabilities.</p></li>
-      <li><h3>Generative-AI-empowered learning &amp; agents</h3><p>Generative agents, teacher simulations, AI literacy, and evidence-based governance for AI in learning.</p></li>
-      <li><h3>Engineering / STEM education</h3><p>XR simulation, STEM problem solving, engineering education, and computational design research.</p></li>
-    </ul>
-    <h3 class="sub">Programs and partners</h3>
+  <section class="globe" id="partners" data-view="globe" aria-labelledby="partners-h">
+    <div class="pin">
+      <h2 id="partners-h">Partners</h2>
+      <p>18 collaborating institutions and places.</p>
+      <ul class="cols"><li data-partner>Wageningen University &amp; Research <span>Netherlands</span></li><li data-partner>Leiden University <span>Netherlands</span></li><li data-partner>Maastricht University <span>Maastricht, Netherlands</span></li><li data-partner>Daegu National University of Education <span>South Korea</span></li><li data-partner>Enuma (EdTech) <span>USA / South Korea</span></li><li data-partner>Seoul National University <span>Seoul, South Korea</span></li><li data-partner>Korea University <span>Seoul, South Korea</span></li><li data-partner>Kongju National University <span>Gongju, South Korea</span></li><li data-partner>Kuala Lumpur <span>Malaysia</span></li><li data-partner>Syracuse University <span>New York, USA</span></li><li data-partner>Georgia State University <span>Atlanta, Georgia, USA</span></li><li data-partner>University of Oklahoma <span>Norman, Oklahoma, USA</span></li><li data-partner>Florida State University <span>Tallahassee, Florida, USA</span></li><li data-partner>New York City <span>New York, USA</span></li><li data-partner>Florida Gulf Coast University <span>Fort Myers, Florida, USA</span></li><li data-partner>Center for Innovative Research in Autism (CIRA) <span>UA, USA</span></li><li data-partner>Center for Youth Development &amp; Intervention (CYDI) <span>UA, USA</span></li><li data-partner>Arizona State University (Dr. Siyuan Song's Lab) <span>Tempe, Arizona, USA</span></li></ul>
+    </div>
+  </section>
+
+  <section class="sheet" id="programs" aria-labelledby="programs-h"><div class="in">
+    <h2 id="programs-h">Research programs</h2>
     <ul class="programs">
-      <li><h4>Learning Analytics System Design &amp; Validation</h4><p>Trainer-facing analytics for autistic individuals' social-interaction dynamics, multimodal analytics in college mathematics collaboration, and analytics on MBA collaboration in a gamified asynchronous course.</p><p class="soft">With CIRA, CYDI, Wageningen University &amp; Research. Active.</p></li>
-      <li><h4>Literature Synthesis on Immersive Learning Design</h4><p>Systematic reviews of scenario-based learning in VR and eye-tracking-based assessment in VR.</p><p class="soft">With Leiden University, Daegu National University of Education. Review program.</p></li>
-      <li><h4>Generative-AI-Empowered Immersive Learning</h4><p>Design of GenAI agents in virtual learning environments, including the ongoing GEAR-UP project.</p><p class="soft">With Enuma and UA departments. Ongoing.</p></li>
-      <li><h4>Engineering Education XR Design</h4><p>Immersive VR simulation-based learning for engineering education and safety training.</p><p class="soft">With Dr. Siyuan Song's Lab, UA College of Engineering. Partnered.</p></li>
+      <li><h3>Learning Analytics System Design &amp; Validation</h3><p>Trainer-facing analytics for autistic individuals' social-interaction dynamics, multimodal analytics in college mathematics collaboration, and analytics on MBA collaboration in a gamified asynchronous course.</p><p class="soft">With CIRA, CYDI, Wageningen University &amp; Research. Active.</p></li>
+      <li><h3>Literature Synthesis on Immersive Learning Design</h3><p>Systematic reviews of scenario-based learning in VR and eye-tracking-based assessment in VR.</p><p class="soft">With Leiden University, Daegu National University of Education. Review program.</p></li>
+      <li><h3>Generative-AI-Empowered Immersive Learning</h3><p>Design of GenAI agents in virtual learning environments, including the ongoing GEAR-UP project.</p><p class="soft">With Enuma and UA departments. Ongoing.</p></li>
+      <li><h3>Engineering Education XR Design</h3><p>Immersive VR simulation-based learning for engineering education and safety training.</p><p class="soft">With Dr. Siyuan Song's Lab, UA College of Engineering. Partnered.</p></li>
     </ul>
-    <details class="fold"><summary>All collaborating institutions (18)</summary><ul class="cols"><li>Wageningen University &amp; Research <span class="soft">Netherlands</span></li><li>Leiden University <span class="soft">Netherlands</span></li><li>Maastricht University <span class="soft">Maastricht, Netherlands</span></li><li>Daegu National University of Education <span class="soft">South Korea</span></li><li>Enuma (EdTech) <span class="soft">USA / South Korea</span></li><li>Seoul National University <span class="soft">Seoul, South Korea</span></li><li>Korea University <span class="soft">Seoul, South Korea</span></li><li>Kongju National University <span class="soft">Gongju, South Korea</span></li><li>Kuala Lumpur <span class="soft">Malaysia</span></li><li>Syracuse University <span class="soft">New York, USA</span></li><li>Georgia State University <span class="soft">Atlanta, Georgia, USA</span></li><li>University of Oklahoma <span class="soft">Norman, Oklahoma, USA</span></li><li>Florida State University <span class="soft">Tallahassee, Florida, USA</span></li><li>New York City <span class="soft">New York, USA</span></li><li>Florida Gulf Coast University <span class="soft">Fort Myers, Florida, USA</span></li><li>Center for Innovative Research in Autism (CIRA) <span class="soft">UA, USA</span></li><li>Center for Youth Development &amp; Intervention (CYDI) <span class="soft">UA, USA</span></li><li>Arizona State University (Dr. Siyuan Song's Lab) <span class="soft">Tempe, Arizona, USA</span></li></ul></details>
-  </section>
+  </div></section>
 
-  <section class="band" id="people" aria-labelledby="people-h">
+  <section class="sheet" id="people" aria-labelledby="people-h"><div class="in">
     <h2 id="people-h">People</h2>
     <p class="prose">We mentor students as co-authors and design partners, with careful feedback, shared credit, and a clear path from apprenticeship to independent scholarly contribution. <span id="advising" data-coauthored></span></p>
     <h3 class="sub">Current members</h3>
@@ -254,11 +203,14 @@
             <div><h4>Jihane Amayou</h4><p class="role">PhD Curriculum &amp; Instruction</p><p>Studies emerging technologies in education, student engagement, digital literacies, and AI in learning. MA Educational Technology, Bahcesehir University.</p><p class="co" hidden></p></div>
           </li>
     </ul>
-  </section>
+  </div></section>
 
-  <section class="band" id="publications" aria-labelledby="publications-h">
+  <section class="sheet" id="publications" aria-labelledby="publications-h"><div class="in">
     <h2 id="publications-h">Publications</h2>
     <p class="prose">The record is read from <a href="https://educatian.github.io/cv/">Dr. Moon's CV</a>. Lab members are in bold. <span class="soft" data-sync role="status"></span></p>
+    <h3 class="sub" id="recent-h">Recent articles with lab students</h3>
+    <ol class="picks" data-list="picks" aria-labelledby="recent-h"></ol>
+    <h3 class="sub">All journal articles</h3>
     <div class="find">
       <div class="grow"><label for="q">Search</label><input id="q" type="search" autocomplete="off"></div>
       <div><label for="tag">Topic</label><select id="tag"><option value="">All topics</option></select></div>
@@ -271,42 +223,95 @@
     <details class="fold"><summary>Talks and presentations</summary><ul class="lines" data-list="talks"></ul></details>
     <div class="impact" id="impact"><div><h3>Citations per year</h3><p class="soft" data-list="impactnote"></p></div><ul class="chart" data-list="chart"></ul></div>
     <noscript><p class="prose">The list needs JavaScript. The full record is on <a href="https://educatian.github.io/cv/">Dr. Moon's site</a>.</p></noscript>
-  </section>
+  </div></section>
 
-  <section class="band" id="projects" aria-labelledby="projects-h">
+  <div class="gap" data-view="aisle" aria-hidden="true"></div>
+
+  <section class="sheet" id="projects" aria-labelledby="projects-h"><div class="in">
     <h2 id="projects-h">Projects</h2>
     <div class="feature">
       <video controls preload="none" playsinline poster="assets/video/cobotlab-trailer-thumb.jpg" width="1280" height="720" aria-label="Cobot Lab trailer"><source src="assets/video/cobotlab-trailer.mp4" type="video/mp4"></video>
       <div><h3>Cobot Lab</h3><p>A VR factory where engineering students work beside BOLT, a rookie collaborative robot whose models are often wrong. They feel stiffness, damping and load with their hands before they predict, test and explain.</p><p class="soft">Unity XR development build for Meta Quest. Headset playtesting is the next step.</p></div>
     </div>
+    <h3 class="sub" id="games">Learning games in development</h3>
+    <ul class="games">
+        <li class="game" id="mecha">
+          <div class="stills">
+            <button type="button" data-still="assets/games/mecha-1.webp"><img src="assets/games/mecha-1-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="A finished two-joint arm on the workbench at night"></button>
+            <button type="button" data-still="assets/games/mecha-2.webp"><img src="assets/games/mecha-2-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="The force diagram drawn over the arm, with the forces and moments panel"></button>
+            <button type="button" data-still="assets/games/mecha-3.webp"><img src="assets/games/mecha-3-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="A design that fails the load test and breaks at the shoulder"></button>
+            <button type="button" data-still="assets/games/mecha-4.webp"><img src="assets/games/mecha-4-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Lock Nine at dawn, with the gate raised"></button>
+          </div>
+          <h4>MECHA // LAB: Night Shift</h4>
+          <p class="focus">Statics and machine design</p>
+          <p>Players build a two-joint arm, draw its free-body diagram, calculate, and load-test the result. They also check what an in-game drafting assistant claims about the design and say where it is wrong. The physics is simplified for a game and has not yet been reviewed by a mechanical engineer.</p>
+          <p class="credit">Unity 6, Windows. In development.</p>
+        </li>
+        <li class="game" id="tide">
+          <div class="stills">
+            <button type="button" data-still="assets/games/tide-1.webp"><img src="assets/games/tide-1-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Riding over the lake bridge at Gulf Shores towards a low sun"></button>
+            <button type="button" data-still="assets/games/tide-2.webp"><img src="assets/games/tide-2-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="White pelicans over the Tennessee River bridge"></button>
+            <button type="button" data-still="assets/games/tide-3.webp"><img src="assets/games/tide-3-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Open fields and October hills beside the Chief Ladiga Trail"></button>
+            <button type="button" data-still="assets/games/tide-4.webp"><img src="assets/games/tide-4-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Monarch butterflies in the dune grass at Gulf Shores"></button>
+          </div>
+          <h4>Trace to Tide</h4>
+          <p class="focus">Place, history and nature</p>
+          <p>A ten-stage bicycle ride from the Natchez Trace to the Gulf of Mexico, built at full scale from open map data. Twenty-five history boards tell what happened along the road, and the animals are those recorded there in October.</p>
+          <p class="credit">Unity 6, Windows. In development. Map data © OpenStreetMap contributors. Elevation: U.S. Geological Survey.</p>
+        </li>
+        <li class="game" id="reboot">
+          <div class="stills">
+            <button type="button" data-still="assets/games/reboot-1.webp"><img src="assets/games/reboot-1-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Lights return to a row of shops in the Suyu alley"></button>
+            <button type="button" data-still="assets/games/reboot-2.webp"><img src="assets/games/reboot-2-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="The rescue robot arrives in the dark Suyu alley"></button>
+            <button type="button" data-still="assets/games/reboot-3.webp"><img src="assets/games/reboot-3-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="A classroom in The Faceless School episode"></button>
+            <button type="button" data-still="assets/games/reboot-4.webp"><img src="assets/games/reboot-4-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Seoul in the early morning at the end of the campaign"></button>
+          </div>
+          <h4>Reboot Seoul 2050</h4>
+          <p class="focus">AI ethics and computational thinking</p>
+          <p>Players program rescue routes, investigate evidence and compare who is helped or left waiting under different policies. An evidence-centered design framework links selected actions to research questions. The recorded actions are evidence for analysis, not a validated score.</p>
+          <p class="credit">Browser game, in development. The stills show the Korean edition.</p>
+        </li>
+        <li class="game" id="ethobot">
+          <div class="stills">
+            <button type="button" data-still="assets/games/ethobot-1.webp"><img src="assets/games/ethobot-1-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Meeting a harbor resident beside the waterfront in Harbor Echo"></button>
+            <button type="button" data-still="assets/games/ethobot-2.webp"><img src="assets/games/ethobot-2-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Inside Tide Cafe with residents of the town"></button>
+          </div>
+          <h4>Ethobot VR</h4>
+          <p class="focus">Ethical reasoning in immersive environments</p>
+          <p>Learners investigate dilemmas, hear different perspectives, inspect sources and revise a decision with evidence. Each episode leaves a record of the learner’s reasoning. Headset validation and empirical evaluation are the next steps.</p>
+          <p class="credit">Unity, in development.</p>
+        </li>
+    </ul>
     <h3 class="sub" id="project-archive">Public projects</h3>
     <div class="pick" role="group" aria-label="Filter projects" data-list="cats"></div>
     <ul class="proj" data-list="projects"></ul>
     <p class="more"><button class="btn quiet" type="button" data-more="projects">Show all projects</button></p>
-  </section>
+  </div></section>
 
-  <section class="band" id="courses" aria-labelledby="courses-h">
+  <section class="sheet" id="courses" aria-labelledby="courses-h"><div class="in">
     <h2 id="courses-h">Courses</h2>
     <p class="prose">University courses and open learning experiences developed by Dr. Jewoong Moon.</p>
     <div data-course-groups></div>
-  </section>
+  </div></section>
 
-  <section class="band" id="grants" aria-labelledby="grants-h">
+  <div class="gap" data-view="aisle" aria-hidden="true"></div>
+
+  <section class="sheet" id="grants" aria-labelledby="grants-h"><div class="in">
     <h2 id="grants-h">Funding</h2>
     <p class="prose" data-list="grantsum"></p>
     <ul class="grants" data-list="funded"></ul>
     <details class="fold"><summary>Pending proposals</summary><ul class="grants" data-list="pending"></ul></details>
-  </section>
+  </div></section>
 
-  <section class="band" id="news" aria-labelledby="news-h">
+  <section class="sheet" id="news" aria-labelledby="news-h"><div class="in">
     <h2 id="news-h">News and honors</h2>
     <div class="two">
       <div><h3>News</h3><ul class="lines" data-list="news"></ul><p class="more"><button class="btn quiet" type="button" data-more="news">Show all news</button></p></div>
       <div><h3>Honors</h3><ul class="lines" data-list="honors"></ul></div>
     </div>
-  </section>
+  </div></section>
 
-  <section class="join" id="join" aria-labelledby="join-h">
+  <section class="join" id="join" data-view="shore" aria-labelledby="join-h">
     <div class="join-in">
       <div>
         <h2 id="join-h">Join the lab</h2>

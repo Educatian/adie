@@ -28,6 +28,10 @@
   const apa = (p) => `${p.authors} (${/in press/i.test(p.status) ? "in press" : p.year}). ${stop(p.title)} ${stop(p.venue)}${url(p.link) ? ` ${url(p.link)}` : ""}`;
   const bib = (p) => { const e = (s) => String(s).replace(/&/g, "\\&"), doi = doiOf(p.link); return `@article{${p.authors.split(",")[0].replace(/\W/g, "")}${p.year}${p.title.split(" ")[0].replace(/\W/g, "")},\n  author = {${e(p.authors)}},\n  title = {${e(p.title)}},\n  journal = {${e(p.venue)}},\n  year = {${p.year}}${doi ? `,\n  doi = {${doi}}` : ""}${p.status ? `,\n  note = {${p.status}}` : ""}\n}`; };
 
+  // TODO: doi.org does not know this DOI (2026-12-25). It is shown as text until it resolves.
+  const unregistered = new Set(["10.7468/mathedu.2024.63.2.1"]);
+  const where = (p) => unregistered.has(doiOf(p.link)) ? "" : url(p.link);
+
   /* Lists that open with a few items */
   const open = {}, state = { q: "", tag: "", who: "", cat: "" };
   let shown = [];
@@ -43,16 +47,24 @@
     const list = all.filter((p) => (!state.tag || (p.tags || []).includes(state.tag)) && by(p) && (!q || `${p.title} ${p.authors} ${p.venue} ${p.year}`.toLowerCase().includes(q)));
     shown = open.pubs ? list : list.slice(0, 8);
     put("pubs", shown.map((p, i) => {
-      const f = cover(p.venue), href = url(p.link);
+      const f = cover(p.venue), href = where(p), doi = doiOf(p.link);
       return `<li>${f ? `<img class="cover" src="assets/img/journal-covers/thumb/${esc(f)}" alt="" width="58" height="78" loading="lazy">` : '<span class="blank" aria-hidden="true"></span>'}<div>
         <p class="t">${link(href, p.title)}</p>
         <p class="a">${authors(p.authors)}</p>
         <p class="v"><i>${esc(p.venue)}</i>, ${esc(p.year)}${p.status ? `. ${esc(p.status)}` : ""}</p>
-        <p class="act"><button type="button" data-copy="apa" data-i="${i}" aria-label="Copy citation for ${esc(p.title)}">Copy citation</button><button type="button" data-copy="bib" data-i="${i}" aria-label="Copy BibTeX for ${esc(p.title)}">BibTeX</button></p>
+        <p class="act">${doi ? href ? `<a href="https://doi.org/${esc(doi)}" aria-label="DOI for ${esc(p.title)}">DOI</a>` : `<span>DOI ${esc(doi)}</span>` : ""}<button type="button" data-copy="apa" data-i="${i}" aria-label="Copy citation for ${esc(p.title)}">Copy citation</button><button type="button" data-copy="bib" data-i="${i}" aria-label="Copy BibTeX for ${esc(p.title)}">BibTeX</button></p>
       </div></li>`;
     }).join(""));
     $("#count").textContent = list.length === all.length ? `${all.length} journal articles` : `${list.length} of ${all.length} journal articles`;
     more("pubs", list.length, 8, "articles");
+  }
+  // The newest articles that have a DOI and a lab student among the authors.
+  function picks() {
+    const list = (data.publications || []).filter((p) => doiOf(p.link) && where(p) && Object.values(LAB).some((t) => t.test(p.authors))).sort((a, b) => b.year - a.year).slice(0, 6);
+    put("picks", list.map((p) => { const f = cover(p.venue), doi = doiOf(p.link); return `<li>
+      <p class="from">${f ? `<img class="cover" src="assets/img/journal-covers/thumb/${esc(f)}" alt="" width="58" height="78" loading="lazy">` : ""}<span>${esc(p.venue)}, ${esc(p.year)}</span></p>
+      <div><p class="t">${esc(p.title)}</p><p class="a">${authors(p.authors)}</p></div>
+      <p class="foot-row"><a href="https://doi.org/${esc(doi)}">doi.org/${esc(doi)}</a></p></li>`; }).join(""));
   }
   function news() {
     const list = [...(data.news || [])].sort((a, b) => String(b.date).localeCompare(String(a.date)));
@@ -66,7 +78,7 @@
     const tag = $("#tag"), kept = state.tag;
     tag.innerHTML = `<option value="">All topics</option>${[...new Set((data.publications || []).flatMap((p) => p.tags || []))].sort().map((t) => `<option>${esc(t)}</option>`).join("")}`;
     tag.value = kept;
-    publications(); news();
+    publications(); picks(); news();
     put("chapters", (data.bookChapters || []).map((c) => `<li><b>${link(url(c.link), c.title)}</b><span class="soft">${authors(c.authors)} (${esc(c.year)}). In <i>${esc(c.bookTitle)}</i>. ${esc(c.publisher)}${c.status ? `. ${esc(c.status)}` : ""}</span></li>`).join(""));
     put("talks", (data.talks || []).map((t) => `<li><b>${esc(t.title)}</b><span class="soft">${esc(t.meta)}</span></li>`).join(""));
     put("honors", (data.honors || []).map((h) => `<li>${esc(h)}</li>`).join(""));
@@ -85,10 +97,10 @@
     if (!Number.isNaN(when.getTime())) $("[data-sync]").textContent = `${live ? "Read live from the CV record" : "Record"} of ${when.toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}.`;
   }
 
-  /* Projects. The four games above are not released and Cobot Lab has its own entry, so this list leaves them out. */
+  /* Projects. The four games are not released and Cobot Lab has its own entry, so this list leaves them out. */
   const elsewhere = new Set(["ethobot-vr", "reboot-seoul-2050", "cobot-lab"]);
   const privateRepos = new Set(["TeachPlay"]);
-  const offline = new Set(["https://thecrimsonthread.vercel.app"]); // returned 404 on 2026-12-25
+  const offline = new Set(["https://thecrimsonthread.vercel.app"]); // TODO: returned 404 on 2026-12-25, add the new address when there is one
   const projects = (window.__cvProjects?.projects || []).filter((p) => !elsewhere.has(p.name));
   const thumb = (src) => String(src).replace(/img\/projects\/(.+)\.\w+$/, "img/projects/thumb/$1.webp");
   function projectList() {
@@ -200,31 +212,26 @@
   viewer.addEventListener("keydown", (e) => { if (e.key === "ArrowRight") step(1); if (e.key === "ArrowLeft") step(-1); });
 
   /* 3D scene */
-  const stage = $("#stage"), motion = $("#motion");
-  const flat = () => { root.className = "no-scene"; stage.classList.remove("live"); motion.textContent = "Turn on 3D"; };
-  if (!root.classList.contains("scene-on")) motion.textContent = "Turn on 3D";
+  const canvas = $("#scene"), motion = $("#motion");
+  const flat = () => { root.className = "no-scene"; motion.textContent = "3D on"; motion.setAttribute("aria-label", "Turn 3D on"); };
+  motion.setAttribute("aria-label", "Turn 3D off");
+  if (!root.classList.contains("scene-on")) flat();
   motion.addEventListener("click", () => { store.set("addie-scene", root.classList.contains("scene-on") ? "off" : "on"); scrollTo(0, 0); location.reload(); });
   let queued = false;
-  const onScroll = () => {
-    if (queued) return;
-    queued = true;
-    requestAnimationFrame(() => { queued = false; spy(); stage.style.setProperty("--hero", Math.max(0, 1 - scrollY / innerHeight * 1.6).toFixed(3)); });
-  };
-  addEventListener("scroll", onScroll, { passive: true });
-  onScroll();
+  addEventListener("scroll", () => { if (!queued) { queued = true; requestAnimationFrame(() => { queued = false; spy(); }); } }, { passive: true });
+  spy();
   if (root.classList.contains("scene-on")) {
-    stage.addEventListener("scenefail", flat);
-    stage.addEventListener("scenepick", (e) => { const b = $(`#${e.detail} [data-still]`); if (b) view(b); });
-    // The still image behind the canvas matches the first frame, so the scene can wait.
+    addEventListener("scenefail", flat);
+    // The still image matches the first frame, so the scene can wait.
     // It starts with the first movement of the visitor. Larger screens also start it after three seconds.
-    const files = ["./assets/scene/frames.js", "./assets/scene/stage.js", "./assets/vendor/three/three.module.min.js", "./assets/vendor/three/three.core.min.js"];
+    const files = ["./assets/scene/lab.js", "./assets/scene/stage.js", "./assets/vendor/three/three.module.min.js", "./assets/vendor/three/three.core.min.js"];
     const signs = ["pointermove", "pointerdown", "touchstart", "wheel", "scroll", "keydown"];
     let begun = false;
     const boot = () => {
       if (begun) return;
       begun = true;
       signs.forEach((n) => removeEventListener(n, boot));
-      import(files[0]).then((m) => m.start(stage, $("canvas", stage))).then(() => stage.classList.add("live")).catch((err) => { console.warn("3D scene unavailable:", err); flat(); });
+      import(files[0]).then((m) => m.start(canvas)).then(() => root.classList.add("live")).catch((err) => { console.warn("3D scene unavailable:", err); flat(); });
     };
     const ready = () => {
       files.forEach((href) => document.head.append(Object.assign(document.createElement("link"), { rel: "modulepreload", href })));
