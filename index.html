@@ -1,32 +1,38 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>AdDIE Lab | Adaptive Design of Immersive E-Learning</title>
-    <meta name="description" content="The Adaptive Design of Immersive E-Learning Lab at The University of Alabama studies immersive learning, learning analytics, adaptive design, generative AI, and STEM education.">
-    <link rel="canonical" href="https://educatian.github.io/adie/">
-    <meta name="theme-color" content="#9e1b32">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="AdDIE Lab | Adaptive Design of Immersive E-Learning">
-    <meta property="og:description" content="A University of Alabama research group advancing inclusive, immersive, adaptive, and analytics-rich learning environments.">
-    <meta property="og:url" content="https://educatian.github.io/adie/">
-    <meta property="og:image" content="https://educatian.github.io/adie/assets/img/og-image-immersive-frame.png">
-    <meta property="og:image:type" content="image/png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="AdDIE Lab | Adaptive Design of Immersive E-Learning">
-    <meta name="twitter:description" content="Immersive learning, analytics, adaptive design, generative AI, and STEM education research at The University of Alabama.">
-    <meta name="twitter:image" content="https://educatian.github.io/adie/assets/img/og-image-immersive-frame.png">
-    <link rel="icon" type="image/svg+xml" href="assets/img/addie-symbol.svg">
-    <link rel="apple-touch-icon" href="assets/img/addie-touch-icon.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=20261102-news-labels">
-    <link rel="stylesheet" href="grant-logos.css?v=20260812">
-    <script type="application/ld+json">
+<html lang="en" class="no-scene">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AdDIE Lab | Adaptive Design of Immersive E-Learning, The University of Alabama</title>
+<meta name="description" content="The Adaptive Design of Immersive E-Learning Lab at The University of Alabama studies immersive learning, learning analytics, adaptive design, generative AI, and STEM education.">
+<link rel="canonical" href="https://educatian.github.io/adie/">
+<meta name="theme-color" content="#f6f7f7">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AdDIE Lab | Adaptive Design of Immersive E-Learning">
+<meta property="og:description" content="A University of Alabama research group that designs and studies immersive, inclusive and analytics-rich learning environments.">
+<meta property="og:url" content="https://educatian.github.io/adie/">
+<meta property="og:image" content="https://educatian.github.io/adie/assets/img/og-frames.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The AdDIE Lab mark as three large frames standing on water in front of a gold disc">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/img/addie-symbol.svg">
+<link rel="apple-touch-icon" href="assets/img/addie-touch-icon.png">
+<link rel="preload" href="assets/fonts/archivo-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+(function () {
+  var root = document.documentElement, store = {};
+  try { store = localStorage; } catch (e) {}
+  root.dataset.theme = store["addie-theme"] || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  // 3D is used only when the visitor has not asked for less motion or less data, and the graphics chip supports WebGL2.
+  var calm = matchMedia("(prefers-reduced-motion: reduce)").matches || (navigator.connection && navigator.connection.saveData);
+  var want = store["addie-scene"] ? store["addie-scene"] === "on" : !calm, gl = false;
+  if (want) try { gl = !!document.createElement("canvas").getContext("webgl2", { failIfMajorPerformanceCaveat: !store["addie-scene"] }); } catch (e) {}
+  if (want && gl) root.className = "scene-on";
+})();
+</script>
+<link rel="stylesheet" href="site.css?v=20261225">
+<script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@graph": [
@@ -73,314 +79,262 @@
         ]
       }
     </script>
-    <link rel="stylesheet" href="assets/current-portfolio.css?v=20260908-thumbnails">
-    <link rel="stylesheet" href="assets/courses.css?v=20261102">
-  </head>
-  <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header" data-header>
-      <a class="brand" href="#home" aria-label="AdDIE Lab home">
-        <img src="assets/img/addie-symbol.svg" width="44" height="44" alt="" aria-hidden="true">
-        <span>
-          <strong>AdDIE Lab</strong>
-          <small>Immersive e-learning research</small>
-        </span>
-      </a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation">
-        <span></span><span></span><span></span>
-      </button>
-      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
-        <a href="#mission">Mission</a>
-        <a href="#research">Research</a>
-        <a href="#courses">Courses</a>
-        <a href="#people">People</a>
-        <a href="#advising">Advising</a>
-        <a href="#publications">Publications</a>
-        <a href="#projects">Projects</a>
-        <a href="#news">News</a>
-        <a href="#join">Join</a>
-      </nav>
-      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle dark and light theme">
-        <span class="theme-icon" aria-hidden="true"></span>
-      </button>
-    </header>
-
-    <main id="main">
-      <section id="home" class="hero section-observe">
-        <div class="hero-bg" aria-hidden="true">
-          <img class="hero-bg-media" src="assets/img/hero/cobotlab-hero-poster.webp" data-hero-anim="assets/img/hero/cobotlab-hero.gif" width="800" height="450" alt="" decoding="async" fetchpriority="low">
-          <span class="hero-scan"></span>
-          <span class="portal-line portal-line-outer"></span>
-          <span class="portal-line portal-line-middle"></span>
-          <span class="portal-line portal-line-inner"></span>
+<script defer src="assets/data/cv-site-data.js?v=20261223-edurev-accepted"></script>
+<script defer src="assets/data/cv-projects-data.js?v=20261225"></script>
+<script defer src="assets/data/journal-covers.js?v=20261225"></script>
+<script defer src="assets/data/teaching-design.js?v=31503a23c15c230368db"></script>
+<script defer src="app.js?v=20261225"></script>
+<script defer src="assets/js/courses.js?v=20261225"></script>
+</head>
+<body>
+<a class="skip" href="#mission">Skip to mission and research</a>
+<header class="head">
+  <a class="brand" href="#top" aria-label="AdDIE Lab, top of page"><svg viewBox="36 36 184 184" width="38" height="38" aria-hidden="true"><path class="m1" d="M49.6 203.2V52.8H206.4V203.2" stroke-width="17.6"/><path class="m2" d="M78.4 188V81.6H177.6V188" stroke-width="14.4"/><path class="m3" d="M105.6 172.8V108.8H150.4V172.8" stroke-width="12.8"/><circle cx="128" cy="140.8" r="10.4"/></svg><span>AdDIE Lab</span></a>
+  <nav id="nav" aria-label="Main">
+    <ul>
+      <li><a href="#games">Games</a></li>
+      <li><a href="#mission">Mission</a></li>
+      <li><a href="#people">People</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#news">News</a></li>
+      <li><a href="#join">Join</a></li>
+    </ul>
+  </nav>
+  <button class="tool" type="button" id="theme">Dark</button>
+  <button class="tool menu" type="button" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+</header>
+<main id="top">
+  <section class="stage" id="stage" aria-label="Introduction and games">
+    <div class="view">
+      <div class="poster"></div>
+      <canvas aria-hidden="true"></canvas>
+      <button class="tool motion" type="button" id="motion">Turn off 3D</button>
+    </div>
+    <div class="stops">
+      <div class="stop" data-stop>
+        <div class="stop-in intro">
+          <h1>AdDIE Lab <span>Adaptive Design of Immersive E-Learning</span></h1>
+          <p class="sum">We design and study immersive, inclusive, analytics-rich learning environments that adapt to how learners engage, collaborate, and develop knowledge.</p>
+          <p class="acts"><a class="btn" href="#mission">Our research</a> <a class="btn quiet" href="#join">Join the lab</a></p>
+          <p class="where">The University of Alabama, College of Education</p>
         </div>
-        <div class="hero-inner">
-          <div class="hero-copy reveal">
-            <div class="hero-lab-label">AdDIE Lab · The University of Alabama</div>
-            <h1>Adaptive Design of Immersive E-Learning Lab</h1>
-            <p class="lead">The AdDIE Lab at The University of Alabama designs and studies immersive, inclusive, analytics-rich learning environments that adapt to how learners engage, collaborate, and develop knowledge.</p>
-            <div class="hero-actions" aria-label="Primary actions">
-              <a class="button primary" href="#research">Explore research</a>
-              <a class="button secondary" href="#join">Join the lab</a>
-            </div>
-          </div>
-          <div class="hero-mark reveal delay-1" aria-hidden="true">
-            <img src="assets/img/addie-symbol-reverse.svg" width="256" height="256" alt="">
-            <span>Immersive Frame</span>
-          </div>
-        </div>
-        <a class="hero-reel-tag" href="#projects" aria-label="Background footage: Cobot Lab, a Unity XR project. Jump to featured projects.">
-          <span class="hero-reel-dot" aria-hidden="true"></span>
-          <span class="hero-reel-label">Live capture</span>
-          <span class="hero-reel-title">Cobot Lab · Unity XR · Meta Quest</span>
-        </a>
-      </section>
-
-      <section id="mission" class="mission section-observe">
-        <div class="section-kicker">Mission</div>
-        <div class="mission-grid">
-          <div class="mission-copy reveal">
-            <h2>Designing learning environments that see more of the learner.</h2>
-            <p>AdDIE Lab conducts immersive learning research and development examining how to promote students' learning engagement and knowledge development in digital learning environments.</p>
-            <p>The work sits at the intersection of inclusive learning, immersive environments, and learning analytics, with a commitment to personalizing these environments for underrepresented learners, including learners with disabilities.</p>
-          </div>
-          <aside class="director-card reveal delay-1" aria-labelledby="director-title">
-            <img src="assets/img/moon-headshot.jpg" width="1024" height="1024" alt="Portrait of Dr. Jewoong Moon">
-            <div>
-              <h3 id="director-title">Dr. Jewoong Moon</h3>
-              <p>Assistant Professor of Instructional Technology, Department of Educational Leadership, Policy, and Technology Studies.</p>
-              <p>Ph.D. Instructional Systems &amp; Learning Technologies, Florida State University.</p>
-              <a href="https://educatian.github.io/cv/">Personal CV site</a>
-            </div>
-          </aside>
-        </div>
-      </section>
-
-      <section class="lab-culture section-observe" aria-labelledby="culture-title">
-        <div class="culture-panel reveal">
-          <div class="section-kicker">Lab Culture</div>
-          <h2 id="culture-title">Mentorship-first, collaborative, and open to new researchers.</h2>
-          <p>AdDIE Lab is built for researchers who want to design inclusive, immersive, and analytics-rich learning environments with methodological care. We mentor students as co-authors and design partners, with particular attention to welcoming underrepresented researchers into rigorous, visible, and humane research practice. Lab work is ambitious, but the working culture is generous: careful feedback, shared credit, and a clear path from apprenticeship to independent scholarly contribution.</p>
-        </div>
-      </section>
-
-      <section id="research" class="research section-observe">
-        <div class="section-heading reveal">
-          <div class="section-kicker">Research Directions</div>
-          <h2>Five connected lines of inquiry.</h2>
-          <p>Each area contributes to a single agenda: adaptive design for evidence-rich, inclusive, immersive learning.</p>
-        </div>
-        <div class="research-grid" data-research-grid></div>
-      </section>
-
-      <section id="courses" class="lab-courses section-observe" aria-labelledby="courses-title">
-        <div class="section-heading reveal">
-          <div class="section-kicker">Courses &amp; Instructional Design</div>
-          <h2 id="courses-title">Courses for learning designers.</h2>
-          <p>University courses and open learning experiences developed by Dr. Jewoong Moon, connecting learning science with instructional design and emerging technologies.</p>
-          <div class="lab-course-totals" data-course-totals aria-label="Course portfolio summary"></div>
-        </div>
-        <div class="lab-course-groups" data-course-groups></div>
-      </section>
-
-      <section id="projects" class="featured-projects section-observe" aria-labelledby="featured-projects-title">
-        <div class="section-heading reveal">
-          <div class="section-kicker">Selected Projects</div>
-          <h2 id="featured-projects-title">Research tools in active development.</h2>
-          <p>Featured work rotates automatically. Use the controls to browse at your own pace or open a focused case-study view.</p>
-        </div>
-        <div data-featured-projects data-image-base="assets/img/projects/" aria-label="Rotating selected projects"></div>
-      </section>
-
-      <section class="constellation section-observe" aria-labelledby="constellation-title">
-        <div class="constellation-copy reveal">
-          <div class="section-kicker">Research Constellation</div>
-          <h2 id="constellation-title">People, themes, and outputs as one living system.</h2>
-          <p>The network visual connects lab members with the research areas and publication topics represented in the CV data.</p>
-        </div>
-        <div class="viz-shell reveal delay-1">
-          <svg id="constellation-viz" role="img" aria-label="Network visualization linking AdDIE Lab themes, people, and publication topics"></svg>
-          <div class="viz-legend" aria-hidden="true">
-            <span><i class="legend-theme"></i> Themes</span>
-            <span><i class="legend-person"></i> People</span>
-            <span><i class="legend-output"></i> Outputs</span>
-          </div>
-        </div>
-      </section>
-
-      <section id="impact" class="impact section-observe">
-        <div class="section-heading reveal">
-          <div class="section-kicker">Research Impact</div>
-          <h2>Evidence of reach across learning sciences and instructional technology.</h2>
-          <p>Scholar profile metrics and publication trends update from the linked analytics snapshot when available.</p>
-        </div>
-        <div class="impact-layout reveal delay-1">
-          <div class="impact-stats" data-impact-stats></div>
-          <div class="impact-chart" data-impact-chart></div>
-        </div>
-      </section>
-
-      <section id="people" class="people section-observe">
-        <div class="section-heading reveal">
-          <div class="section-kicker">People</div>
-          <h2>A research group built around mentorship and collaboration.</h2>
-        </div>
-        <div class="people-groups" data-people></div>
-      </section>
-
-      <section id="advising" class="advising section-observe">
-        <div class="section-heading reveal">
-          <div class="section-kicker">Advising Impact</div>
-          <h2>Mentorship translated into co-authored scholarship.</h2>
-          <p>Current advisees are moving from early-stage apprenticeship into submitted manuscripts, publications, and analytics-rich design research with Dr. Moon.</p>
-        </div>
-        <div class="advising-dashboard reveal delay-1">
-          <div class="advising-chart" data-advising-chart></div>
-        </div>
-      </section>
-
-      <section id="publications" class="publications section-observe">
-        <div class="section-heading reveal">
-          <div class="section-kicker">Publications</div>
-          <h2>Publications</h2>
-          <p>Featured lab-member collaborations, plus the full record synced live from Dr. Moon's CV.</p>
-          <p class="cv-sync-status" data-cv-sync-status aria-live="polite">Using the bundled CV data snapshot.</p>
-          <a class="section-link" href="https://educatian.github.io/cv/" target="_blank" rel="noopener noreferrer">Full publication list on CV ↗</a>
-        </div>
-        <div class="publication-controls reveal" data-publication-filters></div>
-        <div class="publication-grid" data-featured-publications></div>
-        <div class="publication-list" data-publication-list></div>
-        <div class="publication-list" data-book-chapter-list></div>
-      </section>
-
-      <section class="talks section-observe" aria-labelledby="talks-title">
-        <div class="section-heading reveal">
-          <div class="section-kicker">Talks &amp; Invited Presentations</div>
-          <h2 id="talks-title">Recent talks and conference presentations.</h2>
-        </div>
-        <div class="talk-list" data-talks></div>
-      </section>
-
-      <section id="project-archive" class="projects section-observe">
-        <div class="section-heading reveal">
-          <div class="section-kicker">Project Archive &amp; Collaborations</div>
-          <h2>Forty public projects across AI, XR, games, analytics, and open learning.</h2>
-          <p>Use the filters to move from the complete portfolio to a focused research and design area.</p>
-        </div>
-        <div class="project-archive-toolbar reveal" aria-label="Project archive filters">
-          <div class="project-filters" data-project-filters></div>
-          <p class="project-count" data-project-count aria-live="polite"></p>
-        </div>
-        <div class="project-rail" data-projects></div>
-        <div class="collaboration-archive-heading">
-          <div class="section-kicker">Research Collaborations</div>
-          <h3>Programs and partnerships connected to the project portfolio.</h3>
-        </div>
-        <div class="collab-grid" data-collaborations></div>
-      </section>
-
-      <section class="global section-observe" aria-labelledby="global-title">
-        <div class="section-heading reveal">
-          <div class="section-kicker">Global Collaborations</div>
-          <h2 id="global-title">International and campus partners connected through immersive learning research.</h2>
-        </div>
-        <div class="global-layout reveal delay-1">
-          <div class="global-map-shell">
-            <svg id="global-map" role="img" aria-labelledby="global-map-title global-map-desc"></svg>
-          </div>
-          <div class="global-partners" data-global-partners></div>
-        </div>
-      </section>
-
-      <section id="grants" class="grants section-observe" aria-labelledby="grants-title">
-        <div class="section-heading reveal">
-          <div class="section-kicker">Funding Portfolio</div>
-          <h2 id="grants-title">Research support across the lab's project timeline.</h2>
-          <p>Every award and proposal from Dr. Moon's CV, placed on its project period. Open any row for the role, team, funder, program, and budget details.</p>
-        </div>
-        <div class="grant-overview reveal" data-grant-summary></div>
-        <div class="grant-timeline reveal delay-1" data-grants></div>
-      </section>
-
-      <section class="open-science section-observe" aria-labelledby="open-science-title">
-        <div class="section-heading reveal">
-          <div class="section-kicker">Open Science</div>
-          <h2 id="open-science-title">Profiles, code, and data access points.</h2>
-          <p>The lab releases code and datasets alongside publications when verified public links are available, and works with open educational datasets in reproducible learning analytics pipelines.</p>
-        </div>
-        <div class="open-science-grid" data-open-science></div>
-      </section>
-
-      <section id="news" class="news-honors section-observe">
-        <div class="section-heading reveal">
-          <div class="section-kicker">News &amp; Honors</div>
-          <h2>Recent updates and recognitions.</h2>
-        </div>
-        <div class="news-honors-layout">
-          <div class="news-timeline reveal" data-news></div>
-          <div class="honors-list reveal delay-1" data-honors></div>
-        </div>
-      </section>
-
-      <section id="join" class="join section-observe">
-        <div class="join-panel reveal">
-          <div>
-            <div class="section-kicker">Join the Lab</div>
-            <h2>Prospective undergraduate and graduate researchers are welcome.</h2>
-            <p>Prospective members should read key lab papers on VR training for autism, adaptive educational games, and game-based learning engagement before reaching out.</p>
-            <ul class="contact-list">
-              <li><strong>Email</strong><a href="mailto:jmoon19@ua.edu">jmoon19@ua.edu</a></li>
-              <li><strong>Office</strong><span>Autherine Lucy Hall 315E, Tuscaloosa, AL</span></li>
-              <li><strong>Director</strong><span>Dr. Jewoong Moon, Assistant Professor</span></li>
-            </ul>
-          </div>
-          <form class="contact-form" data-contact-form>
-            <label>
-              <span>Name</span>
-              <input name="name" type="text" autocomplete="name" required>
-            </label>
-            <label>
-              <span>Email</span>
-              <input name="email" type="email" autocomplete="email" required>
-            </label>
-            <label>
-              <span>Message</span>
-              <textarea name="message" rows="5" required></textarea>
-            </label>
-            <button class="button primary" type="submit">Open email draft</button>
-            <p class="form-note">The form opens a mailto draft to Dr. Moon. No message is stored by this static site.</p>
-          </form>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="footer-brand">
-        <img src="assets/img/addie-lockup-horizontal.svg" width="380" height="90" alt="AdDIE Lab — Adaptive Design of Immersive E-Learning">
-        <small>The University of Alabama, Department of Educational Leadership, Policy, and Technology Studies</small>
       </div>
-      <nav class="footer-links" aria-label="Footer navigation">
-        <a href="#research">Research</a>
-        <a href="#courses">Courses</a>
-        <a href="#people">People</a>
-        <a href="#advising">Advising</a>
-        <a href="#publications">Publications</a>
-        <a href="#join">Join</a>
-        <a href="#news">News</a>
-        <a href="mailto:jmoon19@ua.edu">jmoon19@ua.edu</a>
-      </nav>
-    </footer>
-    <button class="back-to-top" type="button" data-back-to-top aria-label="Back to top">Top</button>
+      <div class="works" id="games">
+        <article class="stop work" id="mecha" data-stop aria-labelledby="mecha-t">
+          <div class="stop-in"><div class="label">
+            <h2 id="mecha-t">MECHA // LAB: Night Shift</h2>
+            <p class="focus">Statics and machine design</p>
+            <p class="text">Players build a two-joint arm, draw its free-body diagram, calculate, and load-test the result. They also check what an in-game drafting assistant claims about the design and say where it is wrong. The physics is simplified for a game and has not yet been reviewed by a mechanical engineer.</p>
+            <p class="credit">Unity 6, Windows. In development.</p>
+            <div class="stills">
+              <button type="button" data-still="assets/games/mecha-1.webp"><img src="assets/games/mecha-1-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="A finished two-joint arm on the workbench at night"></button>
+              <button type="button" data-still="assets/games/mecha-2.webp"><img src="assets/games/mecha-2-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="The force diagram drawn over the arm, with the forces and moments panel"></button>
+              <button type="button" data-still="assets/games/mecha-3.webp"><img src="assets/games/mecha-3-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="A design that fails the load test and breaks at the shoulder"></button>
+              <button type="button" data-still="assets/games/mecha-4.webp"><img src="assets/games/mecha-4-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Lock Nine at dawn, with the gate raised"></button>
+            </div>
+          </div></div>
+        </article>
+        <article class="stop work right" id="tide" data-stop aria-labelledby="tide-t">
+          <div class="stop-in"><div class="label">
+            <h2 id="tide-t">Trace to Tide</h2>
+            <p class="focus">Place, history and nature</p>
+            <p class="text">A ten-stage bicycle ride from the Natchez Trace to the Gulf of Mexico, built at full scale from open map data. Twenty-five history boards tell what happened along the road, and the animals are those recorded there in October.</p>
+            <p class="credit">Unity 6, Windows. In development. Map data © OpenStreetMap contributors. Elevation: U.S. Geological Survey.</p>
+            <div class="stills">
+              <button type="button" data-still="assets/games/tide-1.webp"><img src="assets/games/tide-1-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Riding over the lake bridge at Gulf Shores towards a low sun"></button>
+              <button type="button" data-still="assets/games/tide-2.webp"><img src="assets/games/tide-2-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="White pelicans over the Tennessee River bridge"></button>
+              <button type="button" data-still="assets/games/tide-3.webp"><img src="assets/games/tide-3-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Open fields and October hills beside the Chief Ladiga Trail"></button>
+              <button type="button" data-still="assets/games/tide-4.webp"><img src="assets/games/tide-4-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Monarch butterflies in the dune grass at Gulf Shores"></button>
+            </div>
+          </div></div>
+        </article>
+        <article class="stop work" id="reboot" data-stop aria-labelledby="reboot-t">
+          <div class="stop-in"><div class="label">
+            <h2 id="reboot-t">Reboot Seoul 2050</h2>
+            <p class="focus">AI ethics and computational thinking</p>
+            <p class="text">Players program rescue routes, investigate evidence and compare who is helped or left waiting under different policies. An evidence-centered design framework links selected actions to research questions. The recorded actions are evidence for analysis, not a validated score.</p>
+            <p class="credit">Browser game, in development. The stills show the Korean edition.</p>
+            <div class="stills">
+              <button type="button" data-still="assets/games/reboot-1.webp"><img src="assets/games/reboot-1-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Lights return to a row of shops in the Suyu alley"></button>
+              <button type="button" data-still="assets/games/reboot-2.webp"><img src="assets/games/reboot-2-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="The rescue robot arrives in the dark Suyu alley"></button>
+              <button type="button" data-still="assets/games/reboot-3.webp"><img src="assets/games/reboot-3-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="A classroom in The Faceless School episode"></button>
+              <button type="button" data-still="assets/games/reboot-4.webp"><img src="assets/games/reboot-4-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Seoul in the early morning at the end of the campaign"></button>
+            </div>
+          </div></div>
+        </article>
+        <article class="stop work right" id="ethobot" data-stop aria-labelledby="ethobot-t">
+          <div class="stop-in"><div class="label">
+            <h2 id="ethobot-t">Ethobot VR</h2>
+            <p class="focus">Ethical reasoning in immersive environments</p>
+            <p class="text">Learners investigate dilemmas, hear different perspectives, inspect sources and revise a decision with evidence. Each episode leaves a record of the learner’s reasoning. Headset validation and empirical evaluation are the next steps.</p>
+            <p class="credit">Unity, in development.</p>
+            <div class="stills">
+              <button type="button" data-still="assets/games/ethobot-1.webp"><img src="assets/games/ethobot-1-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Meeting a harbor resident beside the waterfront in Harbor Echo"></button>
+              <button type="button" data-still="assets/games/ethobot-2.webp"><img src="assets/games/ethobot-2-s.webp" width="640" height="360" loading="lazy" decoding="async" alt="Inside Tide Cafe with residents of the town"></button>
+            </div>
+          </div></div>
+        </article>
+      </div>
+    </div>
+  </section>
 
-    <script defer src="assets/data/cv-site-data.js?v=20261223-edurev-accepted"></script>
-    <script defer src="assets/data/cv-projects-data.js?v=20261003-trailer-thumb"></script>
-    <script defer src="assets/data/featured-projects.js?v=20261003-trailer-thumb"></script>
-    <script defer src="assets/js/featured-rotation.js?v=20261003-cobot-cp"></script>
-    <script defer src="assets/js/hero-reel.js?v=20261003"></script>
-    <script defer src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
-    <script defer src="https://cdn.jsdelivr.net/npm/topojson-client@3"></script>
-    <script defer src="assets/data/teaching-design.js?v=31503a23c15c230368db"></script>
-    <script defer src="assets/js/courses.js?v=20261102-autosync"></script>
-    <script defer src="app.js?v=20261216-journal-covers"></script>
-  </body>
+  <section class="band mission" id="mission" aria-labelledby="mission-h">
+    <h2 id="mission-h">Mission</h2>
+    <p class="lead">AdDIE Lab conducts immersive learning research and development examining how to promote students' learning engagement and knowledge development in digital learning environments.</p>
+    <p class="prose">The work sits at the intersection of inclusive learning, immersive environments, and learning analytics, with a commitment to personalizing these environments for underrepresented learners, including learners with disabilities.</p>
+  </section>
+
+  <section class="band" id="research" aria-labelledby="research-h">
+    <h2 id="research-h">Research directions</h2>
+    <ul class="areas">
+      <li><h3>Immersive learning environments</h3><p>Digital games, VR, AR, and mixed reality environments for authentic learning and assessment.</p></li>
+      <li><h3>Learning analytics &amp; educational data mining</h3><p>Behavioral traces, multimodal data, and interpretable models of how learners act and adapt.</p></li>
+      <li><h3>Inclusive &amp; adaptive learning design</h3><p>Personalized learning environments for underrepresented learners, including learners with disabilities.</p></li>
+      <li><h3>Generative-AI-empowered learning &amp; agents</h3><p>Generative agents, teacher simulations, AI literacy, and evidence-based governance for AI in learning.</p></li>
+      <li><h3>Engineering / STEM education</h3><p>XR simulation, STEM problem solving, engineering education, and computational design research.</p></li>
+    </ul>
+    <h3 class="sub">Programs and partners</h3>
+    <ul class="programs">
+      <li><h4>Learning Analytics System Design &amp; Validation</h4><p>Trainer-facing analytics for autistic individuals' social-interaction dynamics, multimodal analytics in college mathematics collaboration, and analytics on MBA collaboration in a gamified asynchronous course.</p><p class="soft">With CIRA, CYDI, Wageningen University &amp; Research. Active.</p></li>
+      <li><h4>Literature Synthesis on Immersive Learning Design</h4><p>Systematic reviews of scenario-based learning in VR and eye-tracking-based assessment in VR.</p><p class="soft">With Leiden University, Daegu National University of Education. Review program.</p></li>
+      <li><h4>Generative-AI-Empowered Immersive Learning</h4><p>Design of GenAI agents in virtual learning environments, including the ongoing GEAR-UP project.</p><p class="soft">With Enuma and UA departments. Ongoing.</p></li>
+      <li><h4>Engineering Education XR Design</h4><p>Immersive VR simulation-based learning for engineering education and safety training.</p><p class="soft">With Dr. Siyuan Song's Lab, UA College of Engineering. Partnered.</p></li>
+    </ul>
+    <details class="fold"><summary>All collaborating institutions (18)</summary><ul class="cols"><li>Wageningen University &amp; Research <span class="soft">Netherlands</span></li><li>Leiden University <span class="soft">Netherlands</span></li><li>Maastricht University <span class="soft">Maastricht, Netherlands</span></li><li>Daegu National University of Education <span class="soft">South Korea</span></li><li>Enuma (EdTech) <span class="soft">USA / South Korea</span></li><li>Seoul National University <span class="soft">Seoul, South Korea</span></li><li>Korea University <span class="soft">Seoul, South Korea</span></li><li>Kongju National University <span class="soft">Gongju, South Korea</span></li><li>Kuala Lumpur <span class="soft">Malaysia</span></li><li>Syracuse University <span class="soft">New York, USA</span></li><li>Georgia State University <span class="soft">Atlanta, Georgia, USA</span></li><li>University of Oklahoma <span class="soft">Norman, Oklahoma, USA</span></li><li>Florida State University <span class="soft">Tallahassee, Florida, USA</span></li><li>New York City <span class="soft">New York, USA</span></li><li>Florida Gulf Coast University <span class="soft">Fort Myers, Florida, USA</span></li><li>Center for Innovative Research in Autism (CIRA) <span class="soft">UA, USA</span></li><li>Center for Youth Development &amp; Intervention (CYDI) <span class="soft">UA, USA</span></li><li>Arizona State University (Dr. Siyuan Song's Lab) <span class="soft">Tempe, Arizona, USA</span></li></ul></details>
+  </section>
+
+  <section class="band" id="people" aria-labelledby="people-h">
+    <h2 id="people-h">People</h2>
+    <p class="prose">We mentor students as co-authors and design partners, with careful feedback, shared credit, and a clear path from apprenticeship to independent scholarly contribution. <span id="advising" data-coauthored></span></p>
+    <h3 class="sub">Current members</h3>
+    <ul class="people">
+          <li class="person lead-person">
+            <span class="arch"><img src="assets/img/moon-headshot.jpg" width="320" height="320" loading="lazy" decoding="async" alt="Portrait of Jewoong Moon"></span>
+            <div><h4>Dr. Jewoong Moon</h4><p class="role">Director, Assistant Professor of Instructional Technology</p><p>Studies digital game-based learning, inclusive immersive learning experience design, learning analytics, educational data mining, and adaptive learning systems.</p><p class="co" hidden></p></div>
+          </li>
+          <li class="person" data-coauthor="Awoyemi">
+            <span class="arch"><img src="assets/img/people/awoyemi.jpg" width="320" height="320" loading="lazy" decoding="async" alt="Portrait of Idowu Awoyemi"></span>
+            <div><h4>Idowu &quot;David&quot; Awoyemi</h4><p class="role">Lab Manager, PhD Instructional Technology</p><p>Researches e-learning, AI in learning, and instructional design. MEd Educational Technology, Federal University of Technology, Minna, Nigeria.</p><p class="co" hidden></p></div>
+          </li>
+          <li class="person" data-coauthor="Abu">
+            <span class="arch"><img src="assets/img/people/abu.jpg" width="320" height="320" loading="lazy" decoding="async" alt="Portrait of Stephen Abu"></span>
+            <div><h4>Stephen Abu</h4><p class="role">PhD Instructional Technology</p><p>Studies VR simulation, extended reality, gamification, generative AI, and online learning.</p><p class="co" hidden></p></div>
+          </li>
+          <li class="person" data-coauthor="Uddin">
+            <span class="arch"><img src="assets/img/people/uddin.jpg" width="320" height="320" loading="lazy" decoding="async" alt="Portrait of Mohammad Uddin"></span>
+            <div><h4>Mohammad &quot;Mohi&quot; Uddin</h4><p class="role">PhD Instructional Technology; Graduate Senator &amp; Ambassador</p><p>Studies AI in education, learning theories, teacher professional development, and neurodiversity in education. Author of 15+ published articles.</p><p class="co" hidden></p></div>
+          </li>
+          <li class="person" data-coauthor="Olowolafe">
+            <span class="arch"><img src="assets/img/people/olowolafe.jpg" width="320" height="320" loading="lazy" decoding="async" alt="Portrait of Samuel Opeyemi Olowolafe"></span>
+            <div><h4>Samuel Opeyemi Olowolafe</h4><p class="role">PhD Instructional Technology</p><p>Works on education and intelligent transportation systems, with interests in AI in education, online learning, game-based learning, and mathematics education. Over a decade of secondary-school mathematics teaching. MEd Educational Technology, National Open University of Nigeria.</p><p class="co" hidden></p></div>
+          </li>
+          <li class="person" data-coauthor="Sharma">
+            <span class="arch"><img src="assets/img/people/sharma.jpg" width="320" height="320" loading="lazy" decoding="async" alt="Portrait of Vijesh Sharma"></span>
+            <div><h4>Vijesh Sharma</h4><p class="role">PhD Instructional Technology</p><p>Studies adaptive immersive learning, VR-based simulation design, learning analytics, and immersive training for STEM education and workforce development.</p><p class="co" hidden></p></div>
+          </li>
+    </ul>
+    <h3 class="sub">Former contributors</h3>
+    <ul class="people small">
+          <li class="person" data-coauthor="Ghooreian">
+            <span class="arch"><img src="assets/img/people/ghooreian.jpg" width="320" height="320" loading="lazy" decoding="async" alt="Portrait of Arezoo Ghooreian"></span>
+            <div><h4>Arezoo Ghooreian</h4><p class="role">Graduate Research Assistant, PhD</p><p>Works on instructional technology, AI in education, and game-making for computational thinking. MA ESL, Azad University, Iran.</p><p class="co" hidden></p></div>
+          </li>
+          <li class="person" data-coauthor="Ogunniran">
+            <span class="arch"><img src="assets/img/people/ogunniran.jpg" width="320" height="320" loading="lazy" decoding="async" alt="Portrait of Moses Oladele Ogunniran"></span>
+            <div><h4>Moses Oladele Ogunniran</h4><p class="role">PhD Higher Education Administration, GRA</p><p>Focuses on postsecondary access, student success, graduate employability, and career-readiness interventions.</p><p class="co" hidden></p></div>
+          </li>
+          <li class="person" data-coauthor="Searight">
+            <span class="arch"><img src="assets/img/people/searight.jpg" width="320" height="320" loading="lazy" decoding="async" alt="Portrait of Empress Searight"></span>
+            <div><h4>Empress Searight</h4><p class="role">PhD Instructional Technology</p><p>Researches gamification, game-based learning, and AR for STEM. Background in graphic design and instructional technology.</p><p class="co" hidden></p></div>
+          </li>
+          <li class="person" data-coauthor="Amayou">
+            <span class="arch"><img src="assets/img/people/amayou.jpg" width="320" height="320" loading="lazy" decoding="async" alt="Portrait of Jihane Amayou"></span>
+            <div><h4>Jihane Amayou</h4><p class="role">PhD Curriculum &amp; Instruction</p><p>Studies emerging technologies in education, student engagement, digital literacies, and AI in learning. MA Educational Technology, Bahcesehir University.</p><p class="co" hidden></p></div>
+          </li>
+    </ul>
+  </section>
+
+  <section class="band" id="publications" aria-labelledby="publications-h">
+    <h2 id="publications-h">Publications</h2>
+    <p class="prose">The record is read from <a href="https://educatian.github.io/cv/">Dr. Moon's CV</a>. Lab members are in bold. <span class="soft" data-sync role="status"></span></p>
+    <div class="find">
+      <div class="grow"><label for="q">Search</label><input id="q" type="search" autocomplete="off"></div>
+      <div><label for="tag">Topic</label><select id="tag"><option value="">All topics</option></select></div>
+      <div><label for="who">Author</label><select id="who"><option value="">Everyone</option><option value="lab">Any lab student</option></select></div>
+    </div>
+    <p class="count" id="count" role="status"></p>
+    <ol class="pubs" data-list="pubs"></ol>
+    <p class="more"><button class="btn quiet" type="button" data-more="pubs">Show all articles</button></p>
+    <details class="fold"><summary>Book chapters</summary><ul class="lines" data-list="chapters"></ul></details>
+    <details class="fold"><summary>Talks and presentations</summary><ul class="lines" data-list="talks"></ul></details>
+    <div class="impact" id="impact"><div><h3>Citations per year</h3><p class="soft" data-list="impactnote"></p></div><ul class="chart" data-list="chart"></ul></div>
+    <noscript><p class="prose">The list needs JavaScript. The full record is on <a href="https://educatian.github.io/cv/">Dr. Moon's site</a>.</p></noscript>
+  </section>
+
+  <section class="band" id="projects" aria-labelledby="projects-h">
+    <h2 id="projects-h">Projects</h2>
+    <div class="feature">
+      <video controls preload="none" playsinline poster="assets/video/cobotlab-trailer-thumb.jpg" width="1280" height="720" aria-label="Cobot Lab trailer"><source src="assets/video/cobotlab-trailer.mp4" type="video/mp4"></video>
+      <div><h3>Cobot Lab</h3><p>A VR factory where engineering students work beside BOLT, a rookie collaborative robot whose models are often wrong. They feel stiffness, damping and load with their hands before they predict, test and explain.</p><p class="soft">Unity XR development build for Meta Quest. Headset playtesting is the next step.</p></div>
+    </div>
+    <h3 class="sub" id="project-archive">Public projects</h3>
+    <div class="pick" role="group" aria-label="Filter projects" data-list="cats"></div>
+    <ul class="proj" data-list="projects"></ul>
+    <p class="more"><button class="btn quiet" type="button" data-more="projects">Show all projects</button></p>
+  </section>
+
+  <section class="band" id="courses" aria-labelledby="courses-h">
+    <h2 id="courses-h">Courses</h2>
+    <p class="prose">University courses and open learning experiences developed by Dr. Jewoong Moon.</p>
+    <div data-course-groups></div>
+  </section>
+
+  <section class="band" id="grants" aria-labelledby="grants-h">
+    <h2 id="grants-h">Funding</h2>
+    <p class="prose" data-list="grantsum"></p>
+    <ul class="grants" data-list="funded"></ul>
+    <details class="fold"><summary>Pending proposals</summary><ul class="grants" data-list="pending"></ul></details>
+  </section>
+
+  <section class="band" id="news" aria-labelledby="news-h">
+    <h2 id="news-h">News and honors</h2>
+    <div class="two">
+      <div><h3>News</h3><ul class="lines" data-list="news"></ul><p class="more"><button class="btn quiet" type="button" data-more="news">Show all news</button></p></div>
+      <div><h3>Honors</h3><ul class="lines" data-list="honors"></ul></div>
+    </div>
+  </section>
+
+  <section class="join" id="join" aria-labelledby="join-h">
+    <div class="join-in">
+      <div>
+        <h2 id="join-h">Join the lab</h2>
+        <p class="lead">Prospective undergraduate and graduate researchers are welcome.</p>
+        <p class="prose">Please read key lab papers on VR training for autism, adaptive educational games, and game-based learning engagement before reaching out.</p>
+        <dl>
+          <div><dt>Email</dt><dd><a href="mailto:jmoon19@ua.edu">jmoon19@ua.edu</a></dd></div>
+          <div><dt>Office</dt><dd>Autherine Lucy Hall 315E, Tuscaloosa, AL</dd></div>
+          <div><dt>Director</dt><dd><a href="https://educatian.github.io/cv/">Dr. Jewoong Moon</a>, Assistant Professor</dd></div>
+        </dl>
+      </div>
+      <form data-contact>
+        <p><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></p>
+        <p><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></p>
+        <p><label for="f-msg">Message</label><textarea id="f-msg" name="message" rows="5" required></textarea></p>
+        <p><button class="btn" type="submit">Open email draft</button></p>
+        <p class="soft">This opens a draft in your own email program. The site does not store the message.</p>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="foot">
+  <p><strong>AdDIE Lab</strong><br>Department of Educational Leadership, Policy, and Technology Studies, The University of Alabama</p>
+  <p><a href="https://scholar.google.com/citations?user=b-epW38AAAAJ&amp;hl=en">Google Scholar</a> <a href="https://www.researchgate.net/profile/Jewoong-Moon">ResearchGate</a> <a href="https://github.com/Educatian">GitHub</a> <a href="https://educatian.github.io/">Open method guides</a></p>
+</footer>
+<dialog id="viewer" aria-labelledby="viewer-c">
+  <img alt="" width="1280" height="720">
+  <div class="bar"><p id="viewer-c" aria-live="polite"></p><button class="tool" type="button" data-step="-1">Previous</button><button class="tool" type="button" data-step="1">Next</button><button class="tool" type="button" data-close>Close</button></div>
+</dialog>
+</body>
 </html>
