@@ -104,7 +104,7 @@ window.__featuredProjects = [
     "In Harbor Echo, learners explore a coastal town, meet its residents, and trace apparently independent robot claims back to their sources. The investigation makes evidence quality and accountability part of the action.",
     "Built in Unity with browser and Windows development editions alongside the VR project. Current browser play uses desktop controls; headset validation and empirical evaluation remain next steps."
   ],
-  "live": "https://ethobot3d.pages.dev/",
+  "live": "https://ethobot3d.pages.dev/?mode=trial",
   "repo": "",
   "imageCaption": "Actual gameplay · Harbor Echo · English development build",
   "gallery": [
