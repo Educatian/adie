@@ -114,8 +114,8 @@
   }
   put("cats", [{ id: "", label: "All" }, ...(window.__cvProjects?.categories || [])].map((c) => `<button type="button" data-cat="${esc(c.id)}">${esc(c.label)}</button>`).join(""));
 
-  /* Citations per year. The fallback was checked against Google Scholar on 2026-09-29. */
-  const scholar = { total: 3351, h: 26, i10: 47, asOf: "September 2026", years: [[2019, 9], [2020, 36], [2021, 98], [2022, 151], [2023, 211], [2024, 483], [2025, 1124], [2026, 1167]] };
+  /* Citations per year. The fallback was read from Google Scholar on 2026-12-26. */
+  const scholar = { total: 3919, h: 29, i10: 52, asOf: "December 2026", years: [[2020, 37], [2021, 98], [2022, 151], [2023, 213], [2024, 488], [2025, 1121], [2026, 1689]] };
   function impact() {
     const top = Math.max(...scholar.years.map(([, n]) => n));
     put("chart", scholar.years.map(([y, n]) => `<li><div class="bar" style="--v:${(n / top).toFixed(4)}"><span>${num(n)}</span></div><span class="y">${y}</span></li>`).join(""));
