@@ -11,6 +11,7 @@ Static research-group website for the Adaptive Design of Immersive E-Learning La
 
 - `index.html` holds the page text, including mission, research directions, people and game descriptions, so it is readable without JavaScript.
 - The research programs section in `index.html` is written by hand from the public record: five programs, each with folded themes. When a paper changes status (for example from under review to published), update its theme there as well; it is not filled from the CV data.
+- The news stories (`<ol class="stories">` in the news section of `index.html`) are written by hand. Do not put them in `assets/data/cv-site-data.{json,js}`: that data is generated from the CV, and the next update would overwrite them. The one-line News and Honors lists below the stories still come from the CV data. To add a story, copy an `<li><article id="news-...">` block to the top of the list, newest first, and use only facts that are public or cleared for publication.
 - `site.css` holds the layout, type and the light and dark themes.
 - `app.js` renders the CV-based lists (publications, funding, talks, news, honors), the project list, search, the stills viewer, theme, navigation and the contact draft. The `LAB` table near the top lists member names as they appear in author lists. Update it when members change.
 - `assets/js/courses.js` renders the courses and keeps them in step with the CV site.
