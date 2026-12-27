@@ -220,7 +220,6 @@ details.fold > summary { cursor: pointer; padding: 1.05rem 0; font-weight: 650; 
 
 .stories { margin: 0.4rem 0 4rem; border-bottom: 1px solid var(--line); }
 .stories article { display: grid; grid-template-columns: minmax(0, 12rem) minmax(0, 1fr); gap: 0.3rem 2.5rem; padding: 1.6rem 0; border-top: 1px solid var(--line); }
-.stories article { scroll-margin-top: 9rem; }
 .stories .when { color: var(--soft); font-size: 0.97rem; line-height: 1.75; }
 .stories h4 { font-size: clamp(1.25rem, 1.9vw, 1.55rem); line-height: 1.22; text-wrap: balance; margin-bottom: 0.5rem; }
 .stories article p:not(.when) { max-width: 42em; margin-bottom: 0.8rem; }
