@@ -201,6 +201,18 @@
     links.forEach((a, i) => i === on ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current"));
   };
 
+  /* A link such as #news scrolls before the CV record has set the heights above it, and then stops in the wrong place.
+     Set the position again while the page settles, until the visitor moves. Back and reload keep their own position. */
+  const goal = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+  if (goal && performance.getEntriesByType("navigation")[0]?.type === "navigate") {
+    const moves = ["wheel", "touchstart", "pointerdown", "keydown"];
+    const settle = new ResizeObserver(() => goal.scrollIntoView({ behavior: "instant" }));
+    const stop = () => { settle.disconnect(); moves.forEach((n) => removeEventListener(n, stop)); };
+    settle.observe($("main"));
+    moves.forEach((n) => addEventListener(n, stop, { passive: true }));
+    setTimeout(stop, 5000);
+  }
+
   /* Stills viewer */
   const viewer = $("#viewer"), pic = $("img", viewer), cap = $("#viewer-c");
   let set = [], at = 0;
