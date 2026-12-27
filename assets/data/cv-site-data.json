@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T02:07:50.864484+00:00",
+  "generatedAt": "2026-12-27T02:26:15.490232+00:00",
   "sourceCv": "CV_202605_MOON.docx",
   "profile": {
     "name": "Dr. Jewoong Moon",
@@ -43,7 +43,7 @@
       "label": "Journal articles"
     },
     {
-      "value": "21",
+      "value": "22",
       "label": "Conference proceedings"
     },
     {
@@ -59,7 +59,7 @@
       "label": "Presentations"
     },
     {
-      "value": "$608K+",
+      "value": "$609K+",
       "label": "Funded awards"
     }
   ],
@@ -1721,6 +1721,30 @@
       "type": "Journal Manuscript",
       "status": "Submitted",
       "year": "Pipeline",
+      "title": "Technology integration in K–12 science education: A meta-analysis of learning outcomes and instructional practices",
+      "authors": "You, H., Park, S., Kim, M., Aldemir, T., Moon, J., Kourkoulou, T., Zhu, L., Abu, S., Song, D., & Lee, H.",
+      "note": "",
+      "venue": "Journal of Science Education and Technology",
+      "citation": "You, H., Park, S., Kim, M., Aldemir, T., Moon, J., Kourkoulou, T., Zhu, L., Abu, S., Song, D., & Lee, H. (Submitted). Technology integration in K–12 science education: A meta-analysis of learning outcomes and instructional practices. Journal of Science Education and Technology.",
+      "link": ""
+    },
+    {
+      "bucket": "Submitted or Under Review",
+      "type": "Journal Manuscript",
+      "status": "Submitted",
+      "year": "Pipeline",
+      "title": "Designing feedback-supported immersive virtual reality for safety training",
+      "authors": "Awoyemi, I. D., Moon, J., Abu, S., & Song, S.",
+      "note": "mentored collaboration",
+      "venue": "TechTrends",
+      "citation": "* Awoyemi, I. D., Moon, J., Abu, S., & Song, S. (Submitted). Designing feedback-supported immersive virtual reality for safety training. TechTrends.",
+      "link": ""
+    },
+    {
+      "bucket": "Submitted or Under Review",
+      "type": "Journal Manuscript",
+      "status": "Submitted",
+      "year": "Pipeline",
       "title": "Evaluating generative AI tutors across learners’ cognitive profiles through post hoc log analysis",
       "authors": "Moon, J., & Lee, J. Y.",
       "note": "",
@@ -1829,11 +1853,11 @@
       "type": "Journal Manuscript",
       "status": "Submitted",
       "year": "Pipeline",
-      "title": "Teacher engagement in play-based teaching: An interaction analysis in mixed-reality simulation",
-      "authors": "Lim, J., Moon, J., & Chen, Y.",
+      "title": "Balancing play and learning: PreK-5 teachers’ conceptualizations and enactments of play-based teaching in mixed reality simulation",
+      "authors": "Lim, J., Moon, J., Ramberg, E., Lee, J., Chen, Y., & Anderson, E.",
       "note": "",
-      "venue": "Journal of Research on Technology in Education",
-      "citation": "Lim, J., Moon, J., & Chen, Y. (Submitted). Teacher engagement in play-based teaching: An interaction analysis in mixed-reality simulation. Journal of Research on Technology in Education.",
+      "venue": "Education 3-13",
+      "citation": "Lim, J., Moon, J., Ramberg, E., Lee, J., Chen, Y., & Anderson, E. (Submitted). Balancing play and learning: PreK-5 teachers’ conceptualizations and enactments of play-based teaching in mixed reality simulation. Education 3-13.",
       "link": ""
     },
     {
@@ -1863,13 +1887,13 @@
     {
       "bucket": "Submitted or Under Review",
       "type": "Journal Manuscript",
-      "status": "Revising to resubmit",
+      "status": "Under review",
       "year": "Pipeline",
-      "title": "Ethical argumentation structure through learner-chatbot interaction patterns in K-12 pre-service teachers' AI ethics problem-solving process: A structure-quality decoupling",
+      "title": "Ethical argumentation structure in pre-service teachers’ AI ethics problem-solving: Learner–chatbot interaction patterns",
       "authors": "Hong, S., Moon, J., Chae, J., & Cho, H.",
       "note": "corresponding author",
       "venue": "Educational Technology Research and Development",
-      "citation": "‡ Hong, S., Moon, J., Chae, J., & Cho, H. (Revising to resubmit). Ethical argumentation structure through learner-chatbot interaction patterns in K-12 pre-service teachers' AI ethics problem-solving process: A structure-quality decoupling. Educational Technology Research and Development.",
+      "citation": "‡ Hong, S., Moon, J., Chae, J., & Cho, H. (Under review). Ethical argumentation structure in pre-service teachers’ AI ethics problem-solving: Learner–chatbot interaction patterns. Educational Technology Research and Development.",
       "link": ""
     },
     {
@@ -1959,13 +1983,13 @@
     {
       "bucket": "Submitted or Under Review",
       "type": "Journal Manuscript",
-      "status": "Under review",
+      "status": "Revising to resubmit",
       "year": "Pipeline",
       "title": "Exploring fidelity dimensions in extended reality technologies for mechanical engineering education: A systematic review",
       "authors": "Awoyemi, I. D., Abu, S., Yuvaraja, H. K., Patiballa, S. K., & Moon, J.",
       "note": "mentored collaboration",
       "venue": "TechTrends",
-      "citation": "* Awoyemi, I. D., Abu, S., Yuvaraja, H. K., Patiballa, S. K., & Moon, J. (Under review). Exploring fidelity dimensions in extended reality technologies for mechanical engineering education: A systematic review. TechTrends. (ESCI-indexed journal).",
+      "citation": "* Awoyemi, I. D., Abu, S., Yuvaraja, H. K., Patiballa, S. K., & Moon, J. (Revising to resubmit). Exploring fidelity dimensions in extended reality technologies for mechanical engineering education: A systematic review. TechTrends. (ESCI-indexed journal).",
       "link": ""
     },
     {
@@ -2021,23 +2045,47 @@
       "type": "Journal Manuscript",
       "status": "Under review",
       "year": "Pipeline",
-      "title": "Exploratory versus structured interaction: Curiosity-related expression and information retention in two digital learning environments",
+      "title": "Exploratory versus structured interaction in two elementary classrooms: Curiosity-related expression and information retention",
       "authors": "Ham, E., & Moon, J.",
       "note": "corresponding author",
       "venue": "Behaviour & Information Technology",
-      "citation": "‡ Ham, E., & Moon, J. (Under review). Exploratory versus structured interaction: Curiosity-related expression and information retention in two digital learning environments. Behaviour & Information Technology.",
+      "citation": "‡ Ham, E., & Moon, J. (Under review). Exploratory versus structured interaction in two elementary classrooms: Curiosity-related expression and information retention. Behaviour & Information Technology.",
       "link": ""
     },
     {
       "bucket": "Submitted or Under Review",
       "type": "Book Chapter",
-      "status": "Revising to resubmit",
+      "status": "Submitted",
+      "year": "Pipeline",
+      "title": "Analytics in immersive learning experience design: Introducing the MIRROR framework",
+      "authors": "Moon, J., Awoyemi, I. D., Abu, S., Olowolafe, S., & Sharma, V.",
+      "note": "corresponding author",
+      "venue": "In Educational media and technology yearbook (Research Corner). Springer",
+      "citation": "*‡ Moon, J., Awoyemi, I. D., Abu, S., Olowolafe, S., & Sharma, V. (Submitted). Analytics in immersive learning experience design: Introducing the MIRROR framework. In Educational media and technology yearbook (Research Corner). Springer.",
+      "link": ""
+    },
+    {
+      "bucket": "Submitted or Under Review",
+      "type": "Book Chapter",
+      "status": "Abstract submitted",
+      "year": "Pipeline",
+      "title": "Designing for epistemic immersion in graduate academic writing: A design journey with AI-mediated feedback",
+      "authors": "Moon, J., Cho, M.-H., & Wong, W. L.",
+      "note": "corresponding author",
+      "venue": "In Immersive education and artificial intelligence: Critical perspectives on learning, design, and innovation (iLEAD edited volume)",
+      "citation": "‡ Moon, J., Cho, M.-H., & Wong, W. L. (Abstract submitted). Designing for epistemic immersion in graduate academic writing: A design journey with AI-mediated feedback. In Immersive education and artificial intelligence: Critical perspectives on learning, design, and innovation (iLEAD edited volume).",
+      "link": ""
+    },
+    {
+      "bucket": "Submitted or Under Review",
+      "type": "Book Chapter",
+      "status": "Under review",
       "year": "Pipeline",
       "title": "From conversational to agentic AI: The human-AI research mentoring cycle",
       "authors": "Moon, J., & Uddin, M. M.",
       "note": "",
       "venue": "In D. Stoff & N. El-Bassel (Eds.), The science and practice of mentorship: Models and emerging paradigms in artificial intelligence. Cambridge University Press",
-      "citation": "Moon, J., & Uddin, M. M. (Revising to resubmit). From conversational to agentic AI: The human-AI research mentoring cycle. In D. Stoff & N. El-Bassel (Eds.), The science and practice of mentorship: Models and emerging paradigms in artificial intelligence. Cambridge University Press.",
+      "citation": "Moon, J., & Uddin, M. M. (Under review). From conversational to agentic AI: The human-AI research mentoring cycle. In D. Stoff & N. El-Bassel (Eds.), The science and practice of mentorship: Models and emerging paradigms in artificial intelligence. Cambridge University Press.",
       "link": ""
     },
     {
@@ -2081,59 +2129,11 @@
       "type": "Journal Manuscript",
       "status": "In preparation",
       "year": "Pipeline",
-      "title": "Operationalising CEFR in L2 English writing assessment: Divergence patterns between human teachers and large language model judges",
-      "authors": "Wong, W. L., & Moon, J.",
-      "note": "",
-      "venue": "Assessing Writing",
-      "citation": "Wong, W. L., & Moon, J. (In preparation). Operationalising CEFR in L2 English writing assessment: Divergence patterns between human teachers and large language model judges. Assessing Writing.",
-      "link": ""
-    },
-    {
-      "bucket": "In Preparation",
-      "type": "Journal Manuscript",
-      "status": "Revising to resubmit",
-      "year": "Pipeline",
-      "title": "When frontier LLMs disagree: Diametric scoring bias between Gemini and GPT-4o on CEFR writing in Malaysian upper primary ESL",
-      "authors": "Wong, W. L., & Moon, J.",
-      "note": "",
-      "venue": "",
-      "citation": "Wong, W. L., & Moon, J. (Revising to resubmit). When frontier LLMs disagree: Diametric scoring bias between Gemini and GPT-4o on CEFR writing in Malaysian upper primary ESL.",
-      "link": ""
-    },
-    {
-      "bucket": "In Preparation",
-      "type": "Journal Manuscript",
-      "status": "In preparation",
-      "year": "Pipeline",
-      "title": "Design and development research of immersive virtual reality-supported safety training for construction engineering education",
-      "authors": "Awoyemi, I. D., Moon, J., & Song, S.",
-      "note": "mentored collaboration",
-      "venue": "TechTrends",
-      "citation": "* Awoyemi, I. D., Moon, J., & Song, S. (In preparation). Design and development research of immersive virtual reality-supported safety training for construction engineering education. TechTrends.",
-      "link": ""
-    },
-    {
-      "bucket": "In Preparation",
-      "type": "Journal Manuscript",
-      "status": "In preparation",
-      "year": "Pipeline",
-      "title": "Judging value and credibility in feedback and dialogue with an embodied artificial intelligence agent in immersive safety training",
+      "title": "Students’ judgements of embodied agent feedback and dialogue in immersive safety training",
       "authors": "Awoyemi, I. D., Moon, J., Abu, S., & Song, S.",
       "note": "mentored collaboration",
-      "venue": "British Journal of Educational Technology",
-      "citation": "* Awoyemi, I. D., Moon, J., Abu, S., & Song, S. (In preparation). Judging value and credibility in feedback and dialogue with an embodied artificial intelligence agent in immersive safety training. British Journal of Educational Technology.",
-      "link": ""
-    },
-    {
-      "bucket": "In Preparation",
-      "type": "Journal Manuscript",
-      "status": "In preparation",
-      "year": "Pipeline",
-      "title": "Technology Integration and Student Outcomes in K–12 Science Education: A Meta-Analytic Review",
-      "authors": "You, H., Park, S., Hong, K., Zhu, L., Moon, J., Kourkoulou, T., Aldemir, T., Abu, S., Lee, H., & Song, D.",
-      "note": "",
-      "venue": "International Journal of Science Education",
-      "citation": "You, H., Park, S., Hong, K., Zhu, L., Moon, J., Kourkoulou, T., Aldemir, T., Abu, S., Lee, H., & Song, D. (In preparation). Technology Integration and Student Outcomes in K–12 Science Education: A Meta-Analytic Review. International Journal of Science Education.",
+      "venue": "Educational Technology Research and Development",
+      "citation": "* Awoyemi, I. D., Moon, J., Abu, S., & Song, S. (In preparation). Students’ judgements of embodied agent feedback and dialogue in immersive safety training. Educational Technology Research and Development.",
       "link": ""
     },
     {
@@ -2199,10 +2199,10 @@
   ],
   "workingPaperSummary": {
     "total": 40,
-    "submittedOrUnderReview": 30,
-    "inPreparation": 10,
-    "journalManuscripts": 33,
-    "bookChapters": 3,
+    "submittedOrUnderReview": 34,
+    "inPreparation": 6,
+    "journalManuscripts": 31,
+    "bookChapters": 5,
     "conferenceProposals": 4
   },
   "grants": {
@@ -2221,9 +2221,15 @@
       },
       {
         "title": "University of Alabama COE Dean's Summer Doctoral Student Stipend Program",
-        "meta": "$5,700 | June 2026 - August 2026",
+        "meta": "$5,700 | June 2027-August 2027",
         "amount": "$5,700",
         "amountValue": 5700.0
+      },
+      {
+        "title": "Simulations as Interaction Engines: Maximizing Learner Interaction in an Online Graduate Course",
+        "meta": "PI | Total award $1,000, Tide Teaching Grant, UA Teaching Academy, The University of Alabama | January 2027 - May 2027",
+        "amount": "$1,000",
+        "amountValue": 1000.0
       },
       {
         "title": "The Alabama Generative Engineering Textbook (AL-GET): AI-enhanced Personalized Learning for STEM Education",
@@ -2245,7 +2251,7 @@
       },
       {
         "title": "RemixEd: Designing AI- and XR-Enhanced Instructional Modules for Inclusive, Doctoral-Level Online Learning",
-        "meta": "Instructional Tide Teaching Grant, Total award $1,500 | September 2025 - December 2025",
+        "meta": "Instructional Tide Teaching Grant, Total award $1,500 | September 2025 - Dec 2025",
         "amount": "$1,500",
         "amountValue": 1500.0
       },
@@ -2263,7 +2269,7 @@
       },
       {
         "title": "Enhancing Teacher Problem-Solving and Classroom Management Skills through an Open-Access AI-Powered 3D Simulation Platform",
-        "meta": "Lead PI | OSP CREATE Program, The University of Alabama, Total award $4,000 | January 2025 - December 2025",
+        "meta": "Lead PI | OSP CREATE Program, The University of Alabama, Total award $4,000 | Jan 2025 - Dec 2025",
         "amount": "$4,000",
         "amountValue": 4000.0
       },
@@ -2275,19 +2281,19 @@
       },
       {
         "title": "University of Alabama COE Dean's Summer Doctoral Student Stipend Program",
-        "meta": "$5,460 | June 2025 - August 2025",
+        "meta": "$5,460 | June 2025-August 2025",
         "amount": "$5,460",
         "amountValue": 5460.0
       },
       {
         "title": "University of Alabama COE Dean's Summer Doctoral Student Stipend Program",
-        "meta": "$3,500 | June 2024 - August 2024",
+        "meta": "$3,500 | June 2024-August 2024",
         "amount": "$3,500",
         "amountValue": 3500.0
       },
       {
         "title": "Examining Preservice Teachers' Digital Literacy Development and Learning Engagement via Art Integrated Technology-Enhanced Learning",
-        "meta": "Lead PI | The Collaborative Arts Research Initiative, Total award $15,000 | January 2022 - December 2024",
+        "meta": "Lead PI | The Collaborative Arts Research Initiative, Total award $15,000 | Jan 2022 - Dec 2024",
         "amount": "$15,000",
         "amountValue": 15000.0
       }
@@ -2300,8 +2306,8 @@
         "amountValue": null
       },
       {
-        "title": "Task-Valid Variation: Synthetic Multimodal Data for Reliable Recognition of Novice Actions, Amazon Research Awards, Synthetic Data Generation for Multimodal Perception (Fall 2026; AWS Promotional Credits requested separately)",
-        "meta": "Lead PI | Total requested $73,780 | August 2027 - July 2028",
+        "title": "Task-Valid Variation: Synthetic Multimodal Data for Reliable Recognition of Novice Actions",
+        "meta": "Lead PI | Amazon Research Awards, Synthetic Data Generation for Multimodal Perception (Fall 2026; AWS Promotional Credits requested separately), Total requested $73,780 | August 2027 - July 2028",
         "amount": "$73,780",
         "amountValue": 73780.0
       },
@@ -2322,12 +2328,6 @@
         "meta": "Lead PI | Total requested $75,000 (research gift), Microsoft Research AI Economy Institute (AIEI) Open Call 4 | January 2027 - June 2027",
         "amount": "$75,000",
         "amountValue": 75000.0
-      },
-      {
-        "title": "Simulations as Interaction Engines: Maximizing Learner Interaction in an Online Graduate Course",
-        "meta": "PI | Total requested $1,500, Tide Teaching Grant, UA Teaching Academy, The University of Alabama | January 2027 - May 2027",
-        "amount": "$1,500",
-        "amountValue": 1500.0
       },
       {
         "title": "Rehearsing Judgment Under Uncertainty: Designing Debriefing in a Game-Based Classroom Simulation for Transfer in Teacher Learning",
@@ -2355,15 +2355,9 @@
       },
       {
         "title": "Risk-Adaptive Human Oversight for Agentic AI Learning: Testing Teacher Governance and Learner Agency",
-        "meta": "Lead PI | Charles Koch Foundation, Total requested $110,669 | January 2027 - December 2027",
+        "meta": "Lead PI | Charles Koch Foundation, Requested amount $110,669 | January 2027 - December 2027",
         "amount": "$110,669",
         "amountValue": 110669.0
-      },
-      {
-        "title": "From Theme to Transfer: How Tabletop Mechanics Shape Cybersecurity Reasoning",
-        "meta": "PI | Total requested €20,000 (approximately $23,362), Game in Lab 2026 International Call for Projects, Asmodee | May 2027 - April 2029",
-        "amount": "$23,362",
-        "amountValue": 23362.0
       },
       {
         "title": "Beyond the Security Divide: Building a Community-Guided Cybersecurity Education System for Broad and Meaningful Access",
@@ -2391,7 +2385,7 @@
       },
       {
         "title": "Who Benefits from High School Computer Science? Heterogeneous Causal Effects of CS Coursework on STEM Major Declaration: A Bayesian Causal Forest Analysis of HSLS:09",
-        "meta": "Lead PI | Total requested $35,000, AERA-NSF Research Grant Program | September 2026 - August 2028",
+        "meta": "Lead PI | Total award $35,000, AERA-NSF Research Grant Program | September 2026 - August 2028",
         "amount": "$35,000",
         "amountValue": 35000.0
       },
@@ -2405,12 +2399,12 @@
     "withdrawn": []
   },
   "grantPortfolio": {
-    "fundedTotal": 607683,
-    "pendingTotal": 2489064,
-    "fundedCount": 14,
-    "pendingCount": 18,
-    "sourceReportedFundedTotal": 607683,
-    "sourceReportedPendingTotal": 2489064,
+    "fundedTotal": 608683,
+    "pendingTotal": 2464202,
+    "fundedCount": 15,
+    "pendingCount": 16,
+    "sourceReportedFundedTotal": 608683,
+    "sourceReportedPendingTotal": 2464202,
     "withdrawnTotal": 0,
     "withdrawnCount": 0,
     "sourceReportedWithdrawnTotal": 0,
