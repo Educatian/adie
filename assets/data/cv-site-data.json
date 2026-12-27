@@ -672,7 +672,7 @@
       "title": "A narrative review on immersive virtual reality in enhancing high school students’ mathematics competence: From TPACK perspective",
       "authors": "Awoyemi, I. D., Mercado, F., & Moon, J.",
       "venue": "The Mathematical Education",
-      "link": "https://doi.org/10.7468/mathedu.2024.63.2.1",
+      "link": "https://doi.org/10.63311/mathedu.2024.63.2.295",
       "tags": [
         "XR",
         "STEM",
@@ -1313,8 +1313,8 @@
     {
       "year": "2024",
       "category": "International",
-      "citation": "*‡ Awoyemi, I. D., Mercado, F., & Moon, J. (2024). A narrative review on immersive virtual reality in enhancing high school students’ mathematics competence: From TPACK perspective. The Mathematical Education. https://doi.org/10.7468/mathedu.2024.63.2.1 [KCI-indexed, IF5 = 1.28]",
-      "link": "https://doi.org/10.7468/mathedu.2024.63.2.1"
+      "citation": "*‡ Awoyemi, I. D., Mercado, F., & Moon, J. (2024). A narrative review on immersive virtual reality in enhancing high school students’ mathematics competence: From TPACK perspective. The Mathematical Education. https://doi.org/10.63311/mathedu.2024.63.2.295 [KCI-indexed, IF5 = 1.28]",
+      "link": "https://doi.org/10.63311/mathedu.2024.63.2.295"
     },
     {
       "year": "2024",
