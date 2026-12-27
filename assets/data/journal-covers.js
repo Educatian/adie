@@ -60,7 +60,9 @@ window.__journalCovers = {
  "australasianjournalofeducationaltechnology": "ajet.webp",
  "journaloflearninganalytics": "jla.webp",
  "theinternationalreviewofresearchinopenanddistributedlearning": "irrodl.webp",
- "researchinlearningtechnology": "rlt.webp",
  "knowledgemanagementandelearninginternationaljournal": "kmel.webp",
- "thekoreaeducationalreview": "korea-educational-review.webp"
+ "thekoreaeducationalreview": "korea-educational-review.webp",
+ "technologyknowledgeandlearning": "technology-knowledge-and-learning.webp",
+ "journalofautismanddevelopmentaldisorders": "jadd.webp",
+ "internationaljournalofeducationaltechnologyinhighereducation": "ijethe.webp"
 };
