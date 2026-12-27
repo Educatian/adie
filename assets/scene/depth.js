@@ -25,7 +25,7 @@
   addEventListener("scroll", ask, { passive: true }); addEventListener("resize", ask); stand();
 
   /* Items settle once, the first time they are seen. New list items are picked up as they appear. */
-  const kinds = ".person, .picks > li, .proj > li, .games > li, .people > li, .areas > li, .lab-course-card, .rows > li, .grants > li, .nums > div, .two > div, .portrait, .feature, .programs > li";
+  const kinds = ".person, .picks > li, .proj > li, .games > li, .people > li, .areas > li, .lab-course-card, .rows > li, .grants > li, .nums > div, .two > div, .portrait, .feature, .programs .about";
   const seen = new IntersectionObserver((list) => {
     list.filter((e) => e.isIntersecting).forEach((e, i) => {
       seen.unobserve(e.target);
