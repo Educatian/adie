@@ -135,9 +135,21 @@ h2 { font-weight: 800; font-stretch: 125%; letter-spacing: -0.04em; }
 .lead { font-size: clamp(1.4rem, 2.6vw, 2.2rem); line-height: 1.32; font-weight: 500; letter-spacing: -0.015em; max-width: 32em; text-wrap: pretty; }
 .prose { font-size: 1.12rem; max-width: 42em; margin-top: 1.2rem; }
 
-.programs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(30rem, 100%), 1fr)); gap: 2.6rem 4rem; margin-top: 2.6rem; }
-.programs h3 { margin-bottom: 0.3rem; }
-.programs .soft { margin-top: 0.4rem; font-size: 0.98rem; }
+.programs { margin-top: 3.2rem; }
+.programs > li { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 1.4rem clamp(2rem, 5vw, 5rem); align-items: start; padding-bottom: 4rem; }
+.programs .about { border-left: 7px solid var(--crimson); padding-left: 1.3rem; }
+.programs > li:nth-child(even) .about { border-color: var(--teal); }
+.programs h3 { font-size: clamp(1.4rem, 2.2vw, 1.8rem); line-height: 1.15; text-wrap: balance; }
+.programs .ask { font-weight: 600; font-size: 1.12rem; line-height: 1.45; margin: 0.8rem 0; }
+.programs summary { line-height: 1.35; }
+.programs details > p { max-width: 42em; margin-bottom: 0.8rem; }
+.programs .known { border-left: 4px solid var(--teal); padding-left: 0.9rem; }
+.programs details h4 { font-size: 1rem; margin: 1.2rem 0 0.3rem; }
+.programs details li { padding: 0.35rem 0; line-height: 1.45; }
+.programs details li .soft { font-size: 0.95rem; }
+.programs .built { display: flex; flex-wrap: wrap; gap: 0 1.4rem; }
+.programs details[open] { padding-bottom: 1.6rem; }
+.programs .themes { border-bottom: 1px solid var(--line); }
 .people { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(25rem, 100%), 1fr)); gap: 3rem 2.5rem; }
 .person { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 1.3rem; align-items: start; }
 .arch { display: block; border: 6px solid var(--teal); border-bottom: 0; border-radius: 1.5rem 1.5rem 0 0; overflow: hidden; padding: 0.35rem 0.35rem 0; background: var(--raised); }
@@ -221,6 +233,7 @@ dialog .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; 
 dialog .bar p { flex: 1 1 18rem; line-height: 1.4; padding-bottom: 0.8rem; }
 
 @media (max-width: 66rem) {
+  .programs > li { grid-template-columns: minmax(0, 1fr); padding-bottom: 3rem; }
   .menu { display: inline-block; }
   .head { gap: 0.6rem; }
   .head nav { position: fixed; inset: var(--header) 0 auto; background: var(--paper); border-bottom: 1px solid var(--line); padding: 0.5rem var(--gutter) 1rem; visibility: hidden; opacity: 0; }
